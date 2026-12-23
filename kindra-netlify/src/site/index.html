@@ -67,7 +67,7 @@ html.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1.2s cubic-b
 </header>
 
 <style>
-#top{position:relative;background:var(--night);color:#fff;color-scheme:dark;padding:clamp(120px,12vw,160px) max(5vw,18px) 0;overflow:hidden;isolation:isolate}
+#top{position:relative;background:var(--night);color:#fff;color-scheme:dark;padding:clamp(120px,12vw,160px) max(5vw,18px) clamp(56px,7vw,110px);overflow:hidden;isolation:isolate}
 .aur{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .aur i{position:absolute;border-radius:50%;opacity:.55;will-change:transform}
 .aur i:nth-child(1){width:70vw;height:70vw;left:-18vw;top:-30vw;background:radial-gradient(closest-side,rgba(79,93,245,.75),transparent);animation:au1 22s ease-in-out infinite alternate}
@@ -89,9 +89,9 @@ html.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1.2s cubic-b
 .fade{animation:fin 1.4s cubic-bezier(.16,.8,.2,1) both}
 @keyframes fin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 .shotw{perspective:1600px;max-width:1240px;margin:clamp(56px,7vw,90px) auto 0;position:relative}
-.shot{transform-origin:50% 0;transform:rotateX(22deg) scale(.94);border-radius:20px 20px 0 0;background:#0f1428;border:1px solid rgba(255,255,255,.1);border-bottom:0;box-shadow:0 -20px 80px rgba(79,93,245,.35),0 40px 120px rgba(0,0,0,.6);overflow:hidden;will-change:transform;opacity:0;animation:fin2 1.6s cubic-bezier(.16,.8,.2,1) .5s forwards}
+.shot{transform-origin:50% 0;transform:rotateX(22deg) scale(.94);border-radius:22px;background:#0f1428;border:1px solid rgba(255,255,255,.1);box-shadow:0 -20px 80px rgba(79,93,245,.35),0 40px 120px rgba(0,0,0,.6);overflow:hidden;will-change:transform;opacity:0;animation:fin2 1.6s cubic-bezier(.16,.8,.2,1) .5s forwards}
 @keyframes fin2{to{opacity:1}}
-.shotw::after{content:'';position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(transparent,var(--night));pointer-events:none}
+.shotw::after{content:none}
 .app{display:grid;grid-template-columns:200px 1fr 290px;min-height:560px;background:#f7f6f2;color:#0e1120;color-scheme:light;font-size:13px;text-align:left}
 .aside{background:#eff0f7;padding:16px 12px;display:flex;flex-direction:column;gap:3px;border-right:1px solid #e3e5ef}
 .aside .lg{display:flex;align-items:center;gap:8px;font:400 19px var(--h);padding:4px 6px 14px}
@@ -193,9 +193,9 @@ html.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1.2s cubic-b
 </style>
 <section id="film" aria-label="The Kindra film">
  <div class="fw" id="fw">
-  <video id="fvid" muted playsinline preload="metadata" poster="/media/kindra-film-poster.jpg?v=4" aria-label="Kindra film: life moves fast, and Kindra is built for the speed of life">
-   <source src="/media/kindra-film-720.mp4?v=4" type="video/mp4" media="(max-width: 900px)">
-   <source src="/media/kindra-film-1080.mp4?v=4" type="video/mp4">
+  <video id="fvid" muted playsinline preload="metadata" poster="/media/kindra-film-poster.jpg?v=5" aria-label="Kindra film: life moves fast, and Kindra is built for the speed of life">
+   <source src="/media/kindra-film-720.mp4?v=5" type="video/mp4" media="(max-width: 900px)">
+   <source src="/media/kindra-film-1080.mp4?v=5" type="video/mp4">
   </video>
   <div class="fctl">
    <button class="ic" id="fplay" aria-label="Pause film"><svg class="i" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg></button>
@@ -576,7 +576,7 @@ footer .fp{font-size:14px;color:#7f86a8;max-width:320px}
 #top .btn.lt{background:var(--ink);color:var(--bg);box-shadow:0 12px 30px rgba(40,60,140,.22)}
 #top .btn.gh{background:light-dark(rgba(255,255,255,.6),transparent);border-color:light-dark(rgba(255,255,255,.95),rgba(255,255,255,.2))}
 .shot{background:#fff;border-color:light-dark(rgba(255,255,255,.95),rgba(255,255,255,.1));box-shadow:0 -10px 60px rgba(120,150,220,.35),0 40px 100px rgba(40,60,120,.22)}
-.shotw::after{background:linear-gradient(transparent,var(--bg))}
+
 #nav .bar{color:var(--ink)}#nav .btn{background:var(--ink);color:var(--bg)}
 #tick{background:var(--bg);border-top:0;color:var(--mute)}#tick p{color:var(--mute)}.mq span{color:light-dark(#8a8fa6,#7d84a6)}
 #suite{background:linear-gradient(180deg,var(--bg),light-dark(#dfe9f6,#121a30) 18%,light-dark(#dfe9f6,#121a30) 82%,var(--bg));color:var(--ink);color-scheme:inherit}
