@@ -180,6 +180,31 @@ html.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1.2s cubic-b
  <div class="mq" aria-hidden="true" id="mq"></div>
 </section>
 
+
+<style>
+#film{background:var(--bg);padding:clamp(24px,4vw,56px) 0 clamp(40px,6vw,90px)}
+.fw{position:relative;margin:0 auto;width:var(--fw,92vw);border-radius:var(--fr,28px);overflow:hidden;aspect-ratio:16/9;background:#0b0f1d;box-shadow:0 40px 100px light-dark(rgba(40,60,130,.18),rgba(0,0,0,.5));will-change:width,border-radius}
+.fw video{display:block;width:100%;height:100%;object-fit:cover}
+.fctl{position:absolute;left:clamp(14px,2.4vw,32px);bottom:clamp(14px,2.4vw,32px);display:flex;gap:10px}
+.fctl button{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(10,14,30,.38);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;font:600 14px var(--f);cursor:pointer;transition:background .3s}
+.fctl button:hover{background:rgba(10,14,30,.6)}
+.fctl button.ic{width:44px;padding:0;justify-content:center}
+.fctl svg{width:17px;height:17px;flex:none}
+@media(max-width:700px){.fw{--fw:100vw!important;--fr:0px!important}.fctl button span{display:none}.fctl button{width:44px;padding:0;justify-content:center}}
+</style>
+<section id="film" aria-label="The Kindra film">
+ <div class="fw" id="fw">
+  <video id="fvid" muted loop playsinline preload="metadata" poster="/media/kindra-film-poster.jpg" aria-label="Kindra film: life moves fast, and Kindra is built for the speed of life">
+   <source src="/media/kindra-film-720.mp4" type="video/mp4" media="(max-width: 900px)">
+   <source src="/media/kindra-film-1080.mp4" type="video/mp4">
+  </video>
+  <div class="fctl">
+   <button class="ic" id="fplay" aria-label="Pause film"><svg class="i" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg></button>
+   <button id="fsnd" aria-label="Turn sound on"><svg class="i" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg><span>Sound on</span></button>
+  </div>
+ </div>
+</section>
+
 <style>
 #crm{background:var(--bg)}
 .crmh{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end}
@@ -729,10 +754,23 @@ if(QUOTES.length){const qe=$('qts');qe.hidden=false;let qi=0;const show=()=>{con
 const calcw=$('calcw'),calco=$('calco');const openCalc=o=>{calcw.hidden=!o;calco.setAttribute('aria-expanded',o);calco.firstChild.textContent=o?'Hide the cost calculator':'Work out what it would cost your firm';if(o)calc()};
 calco.onclick=()=>openCalc(calcw.hidden);
 document.querySelectorAll('[data-calc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openCalc(true);setTimeout(()=>calcw.scrollIntoView({behavior:'smooth',block:'center'}),60)}));
+
 const nav=$('nav'),mb=$('menu'),mn=$('mnav');
 mb.onclick=()=>{const o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
 mn.addEventListener('click',e=>{if(e.target.closest('a')){mn.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
 const root=document.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;root.classList.add('js');
+/* film: plays muted when on screen, grows to full width as it arrives */
+{const v=$('fvid'),fw=$('fw'),bp=$('fplay'),bs=$('fsnd');let user=false;
+ const icP='<svg class="i" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg>',icPl='<svg class="i" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>';
+ const icOn='<svg class="i" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>',icOff='<svg class="i" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg>';
+ const sync=()=>{bp.innerHTML=v.paused?icPl:icP;bp.setAttribute('aria-label',v.paused?'Play film':'Pause film');bs.innerHTML=(v.muted?icOff:icOn)+`<span>${v.muted?'Sound on':'Sound off'}</span>`;bs.setAttribute('aria-label',v.muted?'Turn sound on':'Turn sound off')};
+ bp.onclick=()=>{user=true;v.paused?v.play():v.pause();};
+ bs.onclick=()=>{v.muted=!v.muted;if(!v.muted){if(v.currentTime>2&&v.paused===false){}v.play()}sync()};
+ v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();
+ if(!rm&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting&&x.intersectionRatio>.35){if(!user)v.play().catch(()=>{})}else if(!x.isIntersecting||x.intersectionRatio<.15){v.pause()}}),{threshold:[0,.15,.35,.6]}).observe(fw)}
+ const grow=()=>{if(innerWidth<=700)return;const r=fw.getBoundingClientRect(),vh=innerHeight;const p=Math.max(0,Math.min(1,(vh-r.top)/(vh*.75)));fw.style.setProperty('--fw',(92+8*p)+'vw');fw.style.setProperty('--fr',(28*(1-p))+'px')};
+ if(!rm){addEventListener('scroll',()=>requestAnimationFrame(grow),{passive:true});addEventListener('resize',grow);grow()}}
+
 const els=[...document.querySelectorAll('.rv')];
 if(rm||!('IntersectionObserver' in window))els.forEach(e=>e.classList.add('in'));
 else{const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1,rootMargin:'0px 0px -5% 0px'});els.forEach(e=>io.observe(e))}
