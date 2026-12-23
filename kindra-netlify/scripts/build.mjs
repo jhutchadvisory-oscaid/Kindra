@@ -15,7 +15,7 @@ const HTML = ['q1.html', 'q2.html', 'q3.html', 'q4.html', 'q5.html', 'q6.html', 
 const JS = ['icons.js', 'icons2.js', 'p3.js', 'p4.js', 'p5.js', 'p6.js', 'p7.js', 'p7b.js', 'p7c.js', 'p7d.js', 'p7e.js', 'p8.js', 'p8b.js', 'p8c.js',
   'p10.js', 'p11.js', 'p12.js', 'p13.js', 'p14.js', 'p15.js', 'p17.js', 'p18.js', 'p19.js', 'p20.js', 'p21.js',
   'p30.js', 'p31.js', 'p32.js', 'p33.js', 'p34.js', 'p35.js', 'p36.js', 'p37.js', 'p38.js', 'p39.js', 'p40.js', 'p41.js', 'p42.js', 'p43.js',
-  'p44.js', 'p45.js', 'p46.js', 'p47.js', 'p48.js', 'p49.js', 'p50.js', 'p51.js', 'p52.js', 'p53.js', 'p55.js', 'p9.js'];
+  'p44.js', 'p45.js', 'p46.js', 'p47.js', 'p48.js', 'p49.js', 'p50.js', 'p51.js', 'p52.js', 'p53.js', 'p55.js', 'p56.js', 'p9.js'];
 
 await rm(r('dist'), { recursive: true, force: true });
 await mkdir(r('dist/app'), { recursive: true });

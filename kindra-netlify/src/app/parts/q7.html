@@ -76,10 +76,25 @@
 </style>
 <style>
 @media(max-width:700px){
- .ho55 h3,.pr55 h3,.acc55 h3,.kbcols .card h3:has(.r){flex-wrap:wrap}
- .ho55 h3 .r,.pr55 h3 .r,.acc55 h3 .r,.kbcols .card h3 .r{flex-basis:100%;margin-left:0;margin-top:2px}
+ .ho55 h3,.pr55 h3,.acc55 h3,.cursug h3,.curteam h3,.kbcols .card h3:has(.r){flex-wrap:wrap}
+ .ho55 h3 .r,.pr55 h3 .r,.acc55 h3 .r,.cursug h3 .r,.curteam h3 .r,.kbcols .card h3 .r{flex-basis:100%;margin-left:0;margin-top:2px}
  .prtab th:nth-child(3),.prtab td:nth-child(3){display:none}
  .prtab select{min-width:0;width:100%}
  #modal .pf{flex-wrap:wrap;row-gap:8px}
 }
+</style>
+<style id="keepcurrent">
+.curtop{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px;margin-bottom:16px}
+.curscore{display:flex;gap:18px;align-items:center}.curscore p{margin:4px 0 0;font-size:15px;max-width:420px}
+.cring{width:84px;height:84px;border-radius:50%;flex:none;display:grid;place-items:center;background:conic-gradient(var(--cc) calc(var(--p)*1%),var(--soft) 0)}.cring b{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;background:var(--panel);font:400 28px var(--h)}
+.cring.sm{width:44px;height:44px}.cring.sm b{width:34px;height:34px;font-size:15px;font-family:var(--f);font-weight:600}
+.curp{display:grid;grid-template-columns:minmax(0,1fr) 1.2fr 32px 64px;gap:10px;align-items:center;padding:7px 0;font-size:13.5px}.curp i{height:8px;border-radius:5px;background:var(--soft);overflow:hidden}.curp em{display:block;height:100%;border-radius:5px}.curp b{text-align:right;font-variant-numeric:tabular-nums}.curp small{color:var(--mute);font-size:12px;text-align:right}
+.curi,.curs{display:flex;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);transition:opacity .4s,transform .4s}.curi:last-of-type,.curs:last-child{border-bottom:0}.curi.gone{opacity:0;transform:translateX(18px)}
+.curt{flex:1;min-width:0;cursor:pointer}.curt small,.curs small{display:block;color:var(--mute);font-size:12px}.curt b,.curs b{display:block;font-weight:500;font-size:15px;margin:2px 0}.curt span{color:var(--mute);font-size:13px}.curs>div:first-child{flex:1;min-width:0}.curs p{margin:4px 0 0;font-size:13px}
+.curb{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;align-items:center}
+.cursug{border-color:color-mix(in srgb,var(--g) 35%,var(--line))}
+.curdone{display:flex;gap:10px;align-items:center}.curdone svg{color:#2f9e44}
+.curstrip{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:12px 16px;margin:0 0 16px;color:var(--ink);cursor:pointer;box-shadow:var(--sh);transition:border-color .3s}.curstrip:hover{border-color:color-mix(in srgb,var(--g) 40%,var(--line))}.curstrip>span:nth-child(2){flex:1}.curstrip b{display:block;font-weight:500}.curstrip small{color:var(--mute);font-size:12.5px}
+.curban{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:color-mix(in srgb,#f59f00 10%,var(--panel));border:1px solid color-mix(in srgb,#f59f00 35%,var(--line));border-radius:18px;padding:14px 16px;margin-bottom:16px}.curban>svg{color:#b7791f;flex:none}.curban>div:nth-child(2){flex:1;min-width:220px}.curban b{display:block;font-weight:500}.curban span{color:var(--mute);font-size:13px}
+@media(max-width:700px){.curi,.curs{flex-direction:column;align-items:stretch;gap:10px}.curb{justify-content:flex-start}.curp{grid-template-columns:minmax(0,1fr) 1fr 28px}.curp small{display:none}}
 </style>
