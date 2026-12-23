@@ -1,0 +1,85 @@
+
+<style id="mobilefix">
+/* ---------- mobile fixes (Dec 2026 audit) ---------- */
+@media(max-width:700px){
+ /* Grow career roadmap: a vertical line of stops instead of a cut-off row */
+ .kpline{overflow:visible}
+ .kplh .seg{flex-wrap:wrap;overflow:visible;border-radius:18px;width:100%}
+ .kplh .seg button{flex:1 1 auto}
+ .kpmetro{flex-direction:column;min-width:0;padding:4px 0 0;gap:0}
+ .kpmetro::before{left:11px;right:auto;top:18px;bottom:18px;width:4px;height:auto}
+ .kpstop{flex-direction:row;align-items:center;text-align:left;gap:14px;padding:11px 0;width:100%}
+ .kpstop i{flex:none}
+ .kpstop b{font-size:15px}
+ .kpstop small{margin-left:auto;min-height:0}
+ /* company journey: tidy grid, no arrows */
+ .journey{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible}
+ .journey>svg{display:none}
+ .journey>div{min-width:0;padding:10px 11px}
+ /* headings with a toggle and a note: the note goes underneath */
+ .card h3:has(.tgl){flex-wrap:wrap}
+ .card h3:has(.tgl) .r{flex-basis:100%;margin:0 0 0 54px}
+ /* to-do lists wrap instead of running off the edge */
+ .tdside{flex-wrap:wrap;overflow:visible}
+ /* plan and rates tables */
+ .rtab td.n.note{display:none}
+ .rtab td[style*="width:130px"]{width:104px!important}
+}
+</style>
+<style id="suitegaps">
+/* ---------- suite gaps ---------- */
+.row55{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.av{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:var(--soft);font-size:12.5px;font-weight:600;flex:none;color:var(--ink)}
+.cvrow{cursor:default}
+.sug55{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.sug55:last-child{border-bottom:0}.sug55 small{grid-column:1;color:var(--mute);font-size:12.5px}.sug55 button{grid-row:1/3;grid-column:2}
+.cvtext{height:min(54vh,520px);min-height:260px;font:14px/1.55 var(--f);white-space:pre-wrap}
+.cvai{margin-top:12px;background:var(--soft)}.cvai p{font-size:14px;margin:8px 0}
+/* pricing */
+.prtab select{min-width:160px}.prtab td,.prtab th{vertical-align:middle}
+.prsum{display:flex;flex-direction:column;gap:6px}
+.prbig{font:400 clamp(40px,4.4vw,56px)/1 var(--h);letter-spacing:-.01em}
+.prm{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.prm div{background:var(--soft);border-radius:14px;padding:10px 12px}.prm small{display:block;color:var(--mute);font-size:12px}.prm b{font:400 22px var(--h)}
+.prbar{position:relative;height:10px;border-radius:6px;background:var(--soft);margin:14px 0 4px;overflow:visible}.prbar>span{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:var(--g);z-index:2}.prbar>span.pp{background:color-mix(in srgb,var(--g) 28%,var(--soft));z-index:1}.prbar i{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink);border-radius:2px;z-index:3}.prbar i.f{background:#e03131}
+.prsum.ok .prbar>span{background:#2f9e44}.prsum.warn .prbar>span{background:#f59f00}.prsum.bad .prbar>span{background:#e03131}
+.prmsg{font-size:14px;margin:6px 0 0}.prsum.bad .prmsg{color:#c92a2a}.prsum.warn .prmsg{color:#b7791f}
+.prdrift{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border-radius:14px;padding:12px 14px;font-size:13.5px;line-height:1.5;margin-top:8px}.prdrift svg{flex:none;margin-top:2px;color:var(--g)}.prdrift a{cursor:pointer;text-decoration:underline}
+/* hiring outlook */
+.ho55{margin-bottom:16px}.ho55 .hosent{font:400 clamp(20px,2vw,26px)/1.3 var(--h);margin:0 0 16px;max-width:760px}
+.hogrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:18px;align-items:start}
+.hodeals{display:grid;gap:4px;max-height:340px;overflow:auto}
+.hod{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:12px;cursor:pointer;transition:background .25s}.hod:hover{background:var(--soft)}.hod input{margin-top:3px;accent-color:var(--g)}.hod b{display:block;font-size:13.5px;font-weight:500}.hod small{color:var(--mute);font-size:12px}
+.hotab{width:100%;border-collapse:collapse;font-size:13px}.hotab th{font-weight:500;color:var(--mute);padding:6px 4px;text-align:center}.hotab th:first-child,.hotab td:first-child{text-align:left;white-space:nowrap;padding-right:12px}.hotab td{padding:9px 4px;text-align:center;border-top:1px solid var(--line);font-variant-numeric:tabular-nums;color:var(--mute)}
+.hotab td.sh{color:#c92a2a;font-weight:600;background:color-mix(in srgb,#e03131 9%,transparent)}.hotab td.tight{color:#b7791f;font-weight:600}.hotab td.spare{color:#2f9e44}
+/* firm view */
+.fi{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--soft);flex:none;color:var(--g)}
+.mbar55{display:grid;grid-template-columns:140px 1fr 56px;gap:10px;align-items:center;font-size:13px;color:var(--mute);padding:6px 0}.mbar55 i{height:9px;border-radius:5px;background:var(--soft);overflow:hidden}.mbar55 em{display:block;height:100%;border-radius:5px;background:var(--g)}.mbar55 b{color:var(--ink);text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.suite55{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
+.st55{display:flex;gap:12px;align-items:flex-start;text-align:left;border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:14px;color:var(--ink);cursor:pointer;transition:border-color .3s,transform .3s}.st55:hover{border-color:color-mix(in srgb,var(--ac) 45%,var(--line));transform:translateY(-1px)}.st55 small{display:block;color:var(--ac);font-weight:600;font-size:11.5px}.st55 b{display:block;font-weight:500;font-size:15px;margin:2px 0}.st55 em{font-style:normal;color:var(--mute);font-size:12.5px}
+/* key accounts */
+.acc55.empty{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}.acc55.empty b{display:flex;gap:8px;align-items:center;font-weight:500}.acc55.empty p{margin:4px 0 0;max-width:520px}
+.accamb{font:400 19px/1.4 var(--h);margin:0 0 14px;max-width:720px}
+.accnums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.accnums div{background:var(--soft);border-radius:14px;padding:10px 12px}.accnums small{display:block;color:var(--mute);font-size:12px}.accnums b{font:400 22px var(--h)}
+.accg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:16px}.accg h4{font-size:12.5px;font-weight:600;color:var(--mute);margin:0 0 8px;text-transform:none}
+.accp{display:grid;grid-template-columns:10px 1fr auto;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}.accp .dot{width:9px;height:9px;border-radius:50%}.accp b{display:block;font-weight:500;font-size:13.5px}.accp small{color:var(--mute);font-size:12px}.accp select{width:auto}
+.accw{display:flex;gap:8px;align-items:center;padding:6px 0;font-size:13.5px}.accw svg{color:var(--g);flex:none}.accw button{margin-left:auto}
+.acca{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:13.5px;cursor:pointer}.acca input{margin-top:3px;accent-color:var(--g)}.acca small{display:block;color:var(--mute);font-size:12px}.acca.done>span{color:var(--mute);opacity:.7}
+.accl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;margin-bottom:16px}
+.accli{text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:6px;color:var(--ink);transition:transform .3s}.accli:hover{transform:translateY(-2px)}
+.acclh{display:flex;justify-content:space-between;gap:10px;align-items:center}.acclh b{font:400 21px/1.2 var(--h)}
+.hl55{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:13px;border:3px solid var(--hc);flex:none}
+.acclm{display:flex;justify-content:space-between;font-size:13px}.accnx{display:flex;gap:6px;align-items:center;font-size:13px;margin-top:4px;color:var(--ink)}.accnx svg{width:14px;height:14px;color:var(--g)}
+/* alumni */
+.al55{cursor:default;align-items:flex-start}.al55 small{display:block}.alb{display:inline-flex;gap:6px;align-items:center;margin-top:6px;font-size:12.5px;color:var(--g);font-weight:500}.alb svg{width:14px;height:14px}.alact{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+/* insight tender notices */
+.itn55{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:0 0 10px}.itn55 span{display:inline-flex;gap:6px;align-items:center}.itn55 svg{width:15px;height:15px}
+@media(max-width:800px){.hogrid{grid-template-columns:1fr}.hodeals{max-height:none}.mbar55{grid-template-columns:110px 1fr 50px}.al55{flex-wrap:wrap}.alact{flex-direction:row;width:100%;padding-left:48px}.prm b,.accnums b{font-size:19px}}
+</style>
+<style>
+@media(max-width:700px){
+ .ho55 h3,.pr55 h3,.acc55 h3,.kbcols .card h3:has(.r){flex-wrap:wrap}
+ .ho55 h3 .r,.pr55 h3 .r,.acc55 h3 .r,.kbcols .card h3 .r{flex-basis:100%;margin-left:0;margin-top:2px}
+ .prtab th:nth-child(3),.prtab td:nth-child(3){display:none}
+ .prtab select{min-width:0;width:100%}
+ #modal .pf{flex-wrap:wrap;row-gap:8px}
+}
+</style>
