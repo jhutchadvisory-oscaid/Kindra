@@ -172,7 +172,7 @@ html.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1.2s cubic-b
 .mq{display:flex;gap:56px;width:max-content;animation:mq 48s linear infinite}
 .mq span{font:400 26px var(--h);white-space:nowrap;display:flex;align-items:center;gap:56px;color:#c3c7e0}
 .mq span::after{content:'';width:6px;height:6px;border-radius:50%;background:var(--dc,var(--k))}
-@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes mq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
 </style>
 <section id="tick" aria-label="What Kindra replaces">
  <p>Everything your firm runs on, in one place</p>
@@ -688,6 +688,15 @@ footer .fp{font-size:14px;color:#7f86a8;max-width:320px}
 .evd{border-left:3px solid #7048e8;padding:2px 0 2px 12px;display:grid;gap:4px}.evd p{font-size:12.5px;color:var(--mute)}.evd p b{color:var(--ink);font-weight:600}
 .oo{display:flex;align-items:center;justify-content:space-between;background:var(--ws);border-radius:12px;padding:10px 12px}.oo b{font-size:12.5px}.oo em{font-style:normal;font-size:11.5px;font-weight:600;padding:6px 11px;border-radius:9px;background:var(--ink);color:var(--bg)}
 @media(max-width:900px){.mob{background:none!important;padding:0!important;overflow:visible!important}.mob .win{max-width:none}.mob .a1,.mob .a2,.mob .a3{opacity:1!important;transform:none!important}.mob .gr em,.mob .skr em{transform:none!important}.skr{grid-template-columns:110px 1fr 30px}.dg{grid-template-columns:1fr}.fr{min-height:0}.wb{min-height:0}.cols3{grid-template-columns:1fr 1fr}.cols3 .fr:last-child{grid-column:1/-1}}
+</style>
+<style id="mfix">
+/* the scrolling strips keep moving on every device, slowly, even where reduced motion is set, and pause when touched */
+@media (prefers-reduced-motion:reduce){.mq{animation:mq 90s linear infinite!important}.row{animation:mq 120s linear infinite!important}.row.rev{animation-direction:reverse!important}}
+.mq,.row{will-change:transform;backface-visibility:hidden}
+#tick:active .mq,.rows:active .row{animation-play-state:paused}
+/* film controls sit top right so they never cover the words */
+.fctl{left:auto!important;bottom:auto!important;right:clamp(12px,2vw,28px);top:clamp(12px,2vw,28px)}
+@media(max-width:700px){.fctl{gap:8px}.fctl button{width:36px!important;min-height:36px!important;height:36px;border-width:1px}.fctl svg{width:15px;height:15px}}
 </style>
 <script>
 {
