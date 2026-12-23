@@ -1,0 +1,15 @@
+{
+  "name": "kindra",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kindra website and app demo, built for Netlify",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && npx --yes serve dist -l 8888"
+  },
+  "dependencies": {
+    "qrcode-generator": "1.4.4"
+  },
+  "engines": { "node": ">=18" }
+}

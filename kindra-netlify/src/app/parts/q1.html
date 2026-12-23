@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kindra</title>
+<meta name="claude:search" content="Kindra is a modern web CRM for a consultancy: a dashboard that tracks won and weighted pipeline against yearly business plan targets by sector, proposition and sub-category, a pipeline board, contacts, companies, campaigns, delivery assurance, invoicing, capacity planning and an AI capture hub for badges, inboxes and conference notes. Soft cream and lilac interface with frosted glass panels, a floating pill navigation and elegant serif headings, in the spirit of Craft, Linear or HubSpot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfaf7,#0d0f1a);--panel:light-dark(#ffffff,#161925);--glass:light-dark(rgba(255,255,255,.72),rgba(22,25,37,.72));--line:light-dark(rgba(18,18,30,.08),rgba(255,255,255,.07));--ink:light-dark(#121217,#eceaf2);--mute:light-dark(#6c6b75,#8e90a3);--soft:light-dark(#f2f1ec,#20243a);
+--g:light-dark(#4353f0,#8d98ff);--on-g:light-dark(#ffffff,#0d0f1a);--g2:light-dark(#3443d6,#a7b0ff);--mist:light-dark(#e8ebff,#1c2142);--up:light-dark(#13804b,#52c992);--bad:light-dark(#cf3f37,#ff8077);--warn:light-dark(#a35f00,#f2b45a);
+--p1:light-dark(#fff3d3,#2e2716);--p2:light-dark(#e6e9ff,#1c2142);--p3:light-dark(#e2f1e3,#16271a);--p4:light-dark(#ffe7db,#33211a);--p5:light-dark(#f9e5f5,#2d1c2b);--p6:light-dark(#ffe2e0,#361c1b);
+--s-home:#4353f0;--s-pipeline:#f07a45;--s-clients:#3f8f4a;--s-campaigns:#e590d8;--s-delivery:#6fa8f2;--s-insights:#f2c14a;--s-settings:#9aa0b4;
+--sh:0 1px 0 rgba(20,20,20,.03),0 8px 24px rgba(20,24,20,.04);--r:18px;--f:'Inter',system-ui,sans-serif;--h:'Instrument Serif',Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;color:var(--ink);font:15px/1.5 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased;background:var(--bg);min-height:100vh}
+h1,h2,h3{font-weight:400;margin:0;line-height:1.08}
+h1,h2{font-family:var(--h);letter-spacing:-.01em}
+h3{font:600 15px var(--f);letter-spacing:-.01em}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--g2)}
+.scroll{overflow-x:auto}
+svg.i{width:18px;height:18px;flex:none;vertical-align:middle}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+</style>
+</head>
+<body>
+<style>
+#top{position:sticky;top:0;z-index:30;padding:12px 16px 0;padding-top:max(12px,env(safe-area-inset-top))}
+#top .bar{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:8px;padding:8px 8px 8px 16px;border-radius:999px;background:var(--glass);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--line);box-shadow:var(--sh)}
+.logo{display:flex;align-items:center;gap:9px;font:400 25px/1 var(--h);color:var(--ink);text-decoration:none;cursor:pointer;margin-right:10px;background:none;border:0;padding:0}
+.logo svg{flex:none}
+#topnav{display:flex;gap:2px}
+#topnav button{border:0;background:none;padding:8px 14px;border-radius:999px;font-weight:500;font-size:14px;color:var(--mute);display:flex;align-items:center;gap:4px;transition:color .15s,background .15s}
+#topnav button:hover,#topnav button.open{color:var(--ink);background:var(--soft)}
+#topnav button.on{color:var(--ink);background:var(--soft)}
+#topnav svg{width:15px;height:15px;opacity:.6}
+.tr{margin-left:auto;display:flex;align-items:center;gap:6px}
+.srch{display:flex;align-items:center;gap:8px;min-width:200px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--mute);font-size:14px}
+.srch kbd{margin-left:auto;font:11px var(--f);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+.chipmode{font-size:12px;padding:5px 10px;border-radius:999px;background:var(--p3);color:var(--up);font-weight:500;white-space:nowrap}
+.chipmode.local{background:var(--p1);color:var(--warn)}
+.menubtn{display:none;border:0;background:none;width:42px;height:42px;border-radius:50%;place-items:center}
+.menubtn svg{width:22px;height:22px}
+#dd{position:fixed;z-index:31;display:none;background:var(--glass);backdrop-filter:blur(22px) saturate(1.4);-webkit-backdrop-filter:blur(22px) saturate(1.4);border:1px solid var(--line);border-radius:22px;box-shadow:0 20px 50px rgba(20,20,40,.14);padding:8px;width:320px;animation:pop .18s ease}
+#dd.open{display:block}
+@keyframes pop{from{opacity:0;transform:translateY(-6px) scale(.98)}}
+.ddi{display:flex;gap:12px;align-items:flex-start;padding:11px 12px;border-radius:14px;cursor:pointer;border:0;background:none;width:100%;text-align:left}
+.ddi:hover,.ddi.on{background:var(--panel)}
+.ddi .dot{width:9px;height:9px;border-radius:50%;margin-top:7px;flex:none}
+.ddi b{display:block;font-weight:600;font-size:14.5px}
+.ddi small{color:var(--mute);font-size:13px}
+#sheet{position:fixed;inset:0;z-index:45;display:none;padding:max(12px,env(safe-area-inset-top)) 12px 12px;background:light-dark(rgba(238,240,236,.55),rgba(8,10,9,.6));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+#sheet.open{display:block}
+#sheet .in{background:var(--glass);backdrop-filter:blur(24px) saturate(1.4);-webkit-backdrop-filter:blur(24px) saturate(1.4);border:1px solid var(--line);border-radius:30px;padding:14px;max-height:100%;overflow-y:auto;box-shadow:0 30px 80px rgba(20,20,40,.18);animation:pop .2s ease}
+#sheet .hd{display:flex;align-items:center;gap:8px;padding:4px 4px 14px 8px}
+.acc{background:light-dark(rgba(255,255,255,.75),rgba(255,255,255,.04));border-radius:22px;margin-bottom:10px;overflow:hidden}
+.acc>button{width:100%;display:flex;align-items:center;justify-content:space-between;border:0;background:none;padding:16px 18px;font-size:17px}
+.acc .items{padding:2px 18px 12px;border-top:1px solid var(--line);margin:0 18px;padding-inline:0}
+.acc .items button{display:flex;align-items:center;gap:14px;width:100%;border:0;background:none;padding:11px 0;font-weight:600;font-size:19px;text-align:left}
+.acc .items .ct{margin-left:auto}
+.acc .items .dot{width:10px;height:10px;border-radius:50%}
+.acc .items button.on{color:var(--g2)}
+#view{padding:30px 16px 110px;max-width:1272px;margin:0 auto;width:100%}
+#tabs{display:none}
+@media(max-width:960px){
+ #topnav,.srch span,.srch kbd,#top .newlbl,.chipmode{display:none}
+ #assistbtn{border:0;background:none;box-shadow:none;padding:8px;min-width:42px}
+ .srch{min-width:0;padding:10px;border:0;background:none}
+ .menubtn{display:grid}
+ #top .bar{padding:6px 6px 6px 16px}
+ #view{padding:22px 14px 130px}
+ #tabs{display:flex;position:fixed;left:50%;transform:translateX(-50%);bottom:max(14px,env(safe-area-inset-bottom));z-index:30;background:var(--glass);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border:1px solid var(--line);border-radius:999px;padding:6px;gap:2px;box-shadow:0 12px 40px rgba(20,20,40,.16);width:min(400px,calc(100% - 28px));justify-content:space-between}
+ #tabs button{background:none;border:0;color:var(--mute);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10.5px;font-weight:500;width:64px;height:54px;border-radius:999px}
+ #tabs button.on{color:var(--ink);background:var(--panel)}
+ #tabs svg{width:22px;height:22px}
+ #tabs .cap,#tabs .cap.on{background:var(--ink);color:var(--bg)!important;width:54px;flex:none}
+ #tabs .cap span{display:none}
+ #tabs .cap svg{width:24px;height:24px}
+}
+</style>
+<header id="top"><div class="bar">
+ <button class="logo" data-go="dashboard" aria-label="Kindra home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" style="fill:var(--g)"/><path d="M9 23 23 9M9 15l8 8M15 9l8 8M9 9l14 14" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".92"/><circle cx="23" cy="9" r="3.4" fill="#f2c14a"/></svg>Kindra</button>
+ <nav id="topnav" aria-label="Main"></nav>
+ <div class="tr"><span class="chipmode" id="modechip" hidden>Connecting…</span><button class="srch" id="srchbtn" aria-label="Search"><i data-lucide="search"></i><span>Search</span><kbd>⌘K</kbd></button><button class="ib dk" id="setbtn" aria-label="Settings" title="Settings" data-go="profile"><i data-lucide="settings"></i></button><button class="ib" id="bellbtn" aria-label="Alerts" title="Alerts"><i data-lucide="bell"></i><span class="bct"></span></button><button class="ib dk" id="newsbtn" aria-label="What's new" title="What's new" data-go="roadmap"><i data-lucide="megaphone"></i></button><button class="ib" id="assistbtn" aria-label="Assist" title="Assist"><i data-lucide="sparkles"></i></button><button class="btn pri" id="newbtn"><i data-lucide="plus"></i><span class="newlbl">New</span></button><button class="avbtn" id="avbtn" aria-label="Your account" aria-haspopup="menu"><span id="avini">JH</span></button><button class="menubtn" id="menubtn" aria-label="Menu"><i data-lucide="menu"></i></button></div>
+</div></header>
+<div id="dd"></div><div id="sheet"></div>
+<main><div id="deco" aria-hidden="true"><i></i><i></i><i></i></div><span id="crumb" hidden></span><div id="view"><p style="color:var(--mute)">Loading your workspace…</p></div></main>
+<nav id="tabs" aria-label="Quick"></nav>

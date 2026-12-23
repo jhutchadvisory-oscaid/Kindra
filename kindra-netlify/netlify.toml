@@ -1,0 +1,18 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# /app and /app/ both open the Kindra app
+[[redirects]]
+  from = "/app"
+  to = "/app/"
+  status = 301
+
+# Long cache for nothing: both pages are single files, so always serve the latest
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

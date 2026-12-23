@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kindra</title>
+<meta name="claude:search" content="Marketing website for Kindra, a CRM for consultancies and professional services firms, with add-on products for market intelligence, bids, whiteboards, delivery and people growth. Visitors scroll through a dark cinematic hero with a large product mock-up, explore CRM features in a bento grid, follow a scroll story through the add-ons, price a plan and sign up or book a demo. Premium SaaS landing page in deep navy, white and soft blue.">
+<meta name="description" content="Kindra is the CRM built for consultancies and professional services firms, with connected tools for market intelligence, bids, workshops, delivery and people.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f2,#0b0f1d);--panel:light-dark(#fff,#141a2c);--ink:light-dark(#0e1120,#eef0f7);--mute:light-dark(#5b5f70,#a1a7bd);--line:light-dark(#e7e4dc,#252c44);--soft:light-dark(#f0eee8,#1b2238);--night:#080c1a;--k:#4f5df5;--k2:#8f9bff;--h:'Instrument Serif',Georgia,serif;--f:'Inter',system-ui,-apple-system,sans-serif;--ins:#1098ad;--win:#e8590c;--shp:#d6336c;--del:#0c8f7c;--grw:#7048e8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--h);font-weight:400;letter-spacing:-.015em;line-height:1;margin:0}
+p{margin:0}a{color:inherit}
+.band{padding-block:clamp(72px,10vw,150px);padding-inline:max(5vw,18px)}
+.wrap{max-width:1240px;margin:0 auto}
+.kick{font-size:14px;font-weight:600;color:var(--k);margin-bottom:18px;display:flex;align-items:center;gap:10px}.kick::before{content:'';width:22px;height:1.5px;background:currentColor}
+.h2{font-size:clamp(40px,5.4vw,76px)}
+.lead{font-size:clamp(17px,1.35vw,20px);color:var(--mute);max-width:620px;margin-top:22px;line-height:1.55}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:600 15px var(--f);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s,background .3s,color .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btn.lt{background:#fff;color:#0e1120;box-shadow:0 10px 30px rgba(79,93,245,.35)}
+.btn.gh{color:inherit;border-color:rgba(127,127,160,.35)}
+.btn svg{width:16px;height:16px;transition:transform .4s}.btn:hover svg{transform:translateX(3px)}
+:focus-visible{outline:3px solid var(--k);outline-offset:3px;border-radius:6px}
+svg.i{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+html.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1.2s cubic-bezier(.16,.8,.2,1) var(--d,0s),transform 1.2s cubic-bezier(.16,.8,.2,1) var(--d,0s)}html.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}html.js .rv{opacity:1;transform:none}}
+</style>
+
+
+</head>
+<body>
+<div id="pbar" aria-hidden="true"></div>
+
+<style>
+#pbar{position:fixed;top:0;left:0;height:2px;width:0;z-index:80;background:linear-gradient(90deg,var(--ins),var(--k),var(--win),var(--shp),var(--del),var(--grw))}
+#nav{position:fixed;inset:0 0 auto;z-index:70;padding:16px max(3vw,14px);transition:padding .5s}
+#nav .bar{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:6px;padding:8px 8px 8px 18px;border-radius:999px;color:#fff;border:1px solid transparent;transition:background .5s,border-color .5s,color .5s,box-shadow .5s}
+#nav.solid{padding-top:10px}#nav.solid .bar{background:light-dark(rgba(255,255,255,.8),rgba(20,26,44,.8));backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);color:var(--ink);border-color:light-dark(rgba(255,255,255,.9),rgba(255,255,255,.06));box-shadow:0 10px 40px rgba(10,15,40,.1)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 28px/1 var(--h);margin-right:auto}
+#nav nav{display:flex;gap:2px}
+#nav nav a,#nav .si{text-decoration:none;font-size:14.5px;font-weight:500;padding:10px 14px;border-radius:999px;opacity:.82;transition:opacity .3s,background .3s}
+#nav nav a:hover,#nav .si:hover{opacity:1;background:rgba(127,127,160,.16)}
+#nav .si{font-weight:600;opacity:1}
+#nav .btn{min-height:42px;padding:0 18px;font-size:14px;background:#fff;color:#0e1120}
+#nav.solid .btn{background:var(--ink);color:var(--bg)}
+#menu{display:none;border:0;background:none;width:44px;height:44px;border-radius:50%;cursor:pointer;color:inherit}
+#mnav{display:none}
+@media(max-width:1020px){#nav nav,#nav .si{display:none}#menu{display:grid;place-items:center}#mnav{position:fixed;top:78px;left:12px;right:12px;z-index:69;background:var(--panel);color:var(--ink);border-radius:24px;box-shadow:0 30px 60px rgba(0,0,0,.25);padding:10px;flex-direction:column;border:1px solid var(--line)}#mnav.open{display:flex}#mnav a{padding:14px 16px;text-decoration:none;font-weight:500;border-radius:14px}#mnav a:hover{background:var(--soft)}}
+@media(max-width:480px){#nav .btn{display:none}}
+</style>
+<header id="nav">
+ <div class="bar">
+  <a class="brand" href="#top" aria-label="Kindra home"><svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#4f5df5"/><path d="M9 23 23 9M9 15l8 8M15 9l8 8M9 9l14 14" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".92"/><circle cx="23" cy="9" r="3.4" fill="#f2c14a"/></svg>Kindra</a>
+  <nav aria-label="Main"><a href="#crm">The CRM</a><a href="#suite">The suite</a><a href="#ai">AI</a><a href="#switch">Switching</a><a href="#pricing">Pricing</a></nav>
+  <a class="si" href="https://claude.ai/artifact/2aEp2vc7mW9Xq59EQZhWvJ" target="_blank" rel="noopener">Sign in</a>
+  <a class="btn" href="#start" data-tab="demo">Book a demo</a>
+  <button id="menu" aria-label="Open menu" aria-expanded="false"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+ <div id="mnav"><a href="#crm">The CRM</a><a href="#suite">The suite</a><a href="#ai">AI</a><a href="#switch">Switching</a><a href="#pricing">Pricing</a><a href="https://claude.ai/artifact/2aEp2vc7mW9Xq59EQZhWvJ" target="_blank" rel="noopener">Sign in</a><a href="#start" data-tab="demo">Book a demo</a></div>
+</header>
+
+<style>
+#top{position:relative;background:var(--night);color:#fff;color-scheme:dark;padding:clamp(140px,16vw,190px) max(5vw,18px) 0;overflow:hidden;isolation:isolate}
+.aur{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aur i{position:absolute;border-radius:50%;opacity:.55;will-change:transform}
+.aur i:nth-child(1){width:70vw;height:70vw;left:-18vw;top:-30vw;background:radial-gradient(closest-side,rgba(79,93,245,.75),transparent);animation:au1 22s ease-in-out infinite alternate}
+.aur i:nth-child(2){width:55vw;height:55vw;right:-14vw;top:-12vw;background:radial-gradient(closest-side,rgba(16,152,173,.55),transparent);animation:au2 26s ease-in-out infinite alternate}
+.aur i:nth-child(3){width:40vw;height:40vw;left:30vw;top:18vw;background:radial-gradient(closest-side,rgba(242,193,74,.22),transparent);animation:au3 30s ease-in-out infinite alternate}
+@keyframes au1{to{transform:translate(12vw,8vw)}}@keyframes au2{to{transform:translate(-10vw,10vw)}}@keyframes au3{to{transform:translate(-8vw,-6vw)}}
+.grid{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000 30%,transparent 75%)}
+.hc{max-width:1000px;margin:0 auto;text-align:center}
+.hbadge{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;color:#c9cdf5;padding:7px 14px 7px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);text-decoration:none;margin-bottom:30px}
+.hbadge b{background:var(--k);color:#fff;font-size:12px;padding:3px 9px;border-radius:999px;font-weight:600}
+#top h1{font-size:clamp(50px,8.2vw,124px);line-height:.95;letter-spacing:-.025em}
+#top h1 .it{font-style:italic;background:linear-gradient(100deg,#fff 10%,#b9c1ff 45%,#8fe3ef 80%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+.hsub{font-size:clamp(17px,1.5vw,21px);color:#b5bad3;max-width:680px;margin:28px auto 0;line-height:1.55}
+.hcta{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:38px}
+.hnote{margin-top:18px;font-size:13.5px;color:#8a90ad}
+.hl>span{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em}
+.hl>span>span{display:inline-block;animation:rise 1.2s cubic-bezier(.16,.8,.2,1) both}
+@keyframes rise{from{transform:translateY(105%)}to{transform:none}}
+.fade{animation:fin 1.4s cubic-bezier(.16,.8,.2,1) both}
+@keyframes fin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.shotw{perspective:1600px;max-width:1240px;margin:clamp(56px,7vw,90px) auto 0;position:relative}
+.shot{transform-origin:50% 0;transform:rotateX(22deg) scale(.94);border-radius:20px 20px 0 0;background:#0f1428;border:1px solid rgba(255,255,255,.1);border-bottom:0;box-shadow:0 -20px 80px rgba(79,93,245,.35),0 40px 120px rgba(0,0,0,.6);overflow:hidden;will-change:transform;opacity:0;animation:fin2 1.6s cubic-bezier(.16,.8,.2,1) .5s forwards}
+@keyframes fin2{to{opacity:1}}
+.shotw::after{content:'';position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(transparent,var(--night));pointer-events:none}
+.app{display:grid;grid-template-columns:200px 1fr 290px;min-height:560px;background:#f7f6f2;color:#0e1120;color-scheme:light;font-size:13px;text-align:left}
+.aside{background:#eff0f7;padding:16px 12px;display:flex;flex-direction:column;gap:3px;border-right:1px solid #e3e5ef}
+.aside .lg{display:flex;align-items:center;gap:8px;font:400 19px var(--h);padding:4px 6px 14px}
+.aside a{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:10px;color:#4a4f66;text-decoration:none;font-weight:500}
+.aside a.on{background:#fff;color:#0e1120;box-shadow:0 2px 6px rgba(20,20,60,.06)}
+.aside a svg{width:15px;height:15px}
+.aside .sep{font-size:11px;color:#8a8fa6;font-weight:600;padding:16px 10px 6px}
+.aside .apps{display:flex;gap:6px;padding:4px 10px}
+.main{padding:18px 20px;display:flex;flex-direction:column;gap:14px}
+.mh{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.mh small{color:#8a8fa6;font-size:11.5px}.mh h4{margin:2px 0 0;font:400 26px/1.05 var(--h)}
+.mh .nb{background:#0e1120;color:#fff;border-radius:999px;padding:7px 12px;font-weight:600;font-size:12px;white-space:nowrap}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.kpi{background:#fff;border-radius:14px;padding:12px 14px;box-shadow:0 1px 3px rgba(20,20,60,.05)}
+.kpi small{color:#8a8fa6;font-size:11px}.kpi b{display:block;font:400 22px/1.15 var(--h)}.kpi em{font-style:normal;font-size:11px;color:#2f9e44}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;flex:1}
+.col{background:#efede7;border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.col h5{margin:0 0 2px;font-size:11.5px;color:#6a6f86;display:flex;justify-content:space-between}
+.dc{background:#fff;border-radius:11px;padding:10px;box-shadow:0 1px 3px rgba(20,20,60,.06)}
+.dc b{display:block;font-size:12px;line-height:1.3}.dc small{display:block;color:#8a8fa6;font-size:10.5px;margin-top:2px}
+.dc .ft{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:11px;font-weight:600}
+.dc .pr{font-size:10px;font-weight:600;color:#4f5df5}
+.av{width:20px;height:20px;border-radius:50%;display:inline-grid;place-items:center;font-size:8.5px;font-weight:700;color:#fff}
+.side{background:#fff;border-left:1px solid #ebe9e3;padding:18px 16px;display:flex;flex-direction:column;gap:12px}
+.side h6{margin:0;font-size:12px;color:#6a6f86}
+.ev{display:grid;grid-template-columns:40px 1fr;gap:10px;font-size:12px}.ev time{font-size:11px;color:#8a8fa6}.ev b{display:block}.ev span{color:#8a8fa6;font-size:11px}
+.ip{border-radius:14px;padding:12px;background:linear-gradient(160deg,#e3f6f9,#fff);border:1px solid #cdeef3}
+.ip small{display:flex;gap:6px;align-items:center;font-weight:600;font-size:11px;color:#0b7285}
+.ip b{display:block;font-size:12.5px;margin:6px 0 4px;line-height:1.35}.ip p{font-size:11.5px;color:#4a4f66;font-style:italic}
+.qq{border-radius:14px;padding:12px;background:#0e1120;color:#fff}.qq small{color:#a6acd0;font-size:11px}.qq b{display:block;font-size:12.5px;margin-top:4px}.qq span{display:inline-block;margin-top:8px;background:#fff;color:#0e1120;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:600}
+@media(max-width:1060px){.app{grid-template-columns:1fr 260px}.aside{display:none}}
+@media(max-width:760px){.app{grid-template-columns:1fr;min-height:0}.side{display:none}.kpis{grid-template-columns:1fr 1fr}.board{grid-template-columns:1fr 1fr}.board .col:nth-child(n+3){display:none}}
+</style>
+<section id="top">
+ <div class="aur" aria-hidden="true"><i></i><i></i><i></i></div><div class="clouds" aria-hidden="true"><svg class="c1" viewBox="0 0 200 80" aria-hidden="true"><g fill="#fff"><ellipse cx="60" cy="52" rx="48" ry="22"/><ellipse cx="100" cy="38" rx="40" ry="30"/><ellipse cx="140" cy="52" rx="44" ry="20"/><ellipse cx="85" cy="58" rx="70" ry="16"/></g></svg><svg class="c2" viewBox="0 0 200 80" aria-hidden="true"><g fill="#fff"><ellipse cx="60" cy="52" rx="48" ry="22"/><ellipse cx="100" cy="38" rx="40" ry="30"/><ellipse cx="140" cy="52" rx="44" ry="20"/><ellipse cx="85" cy="58" rx="70" ry="16"/></g></svg><svg class="c3" viewBox="0 0 200 80" aria-hidden="true"><g fill="#fff"><ellipse cx="60" cy="52" rx="48" ry="22"/><ellipse cx="100" cy="38" rx="40" ry="30"/><ellipse cx="140" cy="52" rx="44" ry="20"/><ellipse cx="85" cy="58" rx="70" ry="16"/></g></svg><svg class="c4" viewBox="0 0 200 80" aria-hidden="true"><g fill="#fff"><ellipse cx="60" cy="52" rx="48" ry="22"/><ellipse cx="100" cy="38" rx="40" ry="30"/><ellipse cx="140" cy="52" rx="44" ry="20"/><ellipse cx="85" cy="58" rx="70" ry="16"/></g></svg></div><div class="grid" aria-hidden="true"></div>
+ <div class="hc">
+  <a class="hbadge fade" href="#suite"><b>New</b>Kindra Insight: know what's changing before your clients do</a>
+  <h1 class="hl"><span><span>The CRM for firms</span></span><br><span><span style="animation-delay:.12s">that <em class="it">win the work</em></span></span><br><span><span style="animation-delay:.24s">and deliver it.</span></span></h1>
+  <p class="hsub fade" style="animation-delay:.45s">Kindra Connect runs your clients, pipeline, events, delivery and money in one place. Add market intelligence, bids, workshops, project delivery and people growth as you need them, all built on the same CRM.</p>
+  <div class="hcta fade" style="animation-delay:.6s"><a class="btn lt" href="#start" data-tab="demo">Book a demo<svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn gh" href="#start" data-tab="solo">Start free</a></div>
+  <p class="hnote fade" style="animation-delay:.7s">Free for up to 3 people · Moving from Salesforce, HubSpot or Dynamics? We migrate you.</p>
+ </div>
+ <div class="shotw"><div class="shot" id="shot" role="img" aria-label="Kindra Connect showing the pipeline, today's meetings and an Insight prompt">
+  <div class="app">
+   <div class="aside"><div class="lg"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#4f5df5"/><path d="M9 23 23 9M9 15l8 8M15 9l8 8M9 9l14 14" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="23" cy="9" r="3.4" fill="#f2c14a"/></svg>Kindra Connect</div>
+    <a tabindex="-1"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>My work</a>
+    <a class="on" tabindex="-1"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 8v6M12 8v9M16 8v4"/></svg>Pipeline</a>
+    <a tabindex="-1"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h6M9 11h6M9 15h4"/></svg>Clients</a>
+    <a tabindex="-1"><svg class="i" viewBox="0 0 24 24"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2M7 12h10"/></svg>Leads & capture</a>
+    <a tabindex="-1"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Delivery</a>
+    <a tabindex="-1"><svg class="i" viewBox="0 0 24 24"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>Finance</a>
+    <div class="sep">Your suite</div>
+    <div class="apps"><svg width="22" height="22" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#1098ad"/></svg><svg width="22" height="22" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#e8590c"/></svg><svg width="22" height="22" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#d6336c"/></svg><svg width="22" height="22" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#0c8f7c"/></svg><svg width="22" height="22" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#7048e8"/></svg></div>
+   </div>
+   <div class="main">
+    <div class="mh"><div><small>Pipeline · all sectors</small><h4>£3.69m open, £1.33m weighted</h4></div><span class="nb">+ New deal</span></div>
+    <div class="kpis"><div class="kpi"><small>Won this year</small><b>£2.71m</b><em>113% of target</em></div><div class="kpi"><small>Win rate</small><b>68%</b><em>up 6 points</em></div><div class="kpi"><small>Owed to you</small><b>£324k</b></div><div class="kpi"><small>Live projects</small><b>59</b></div></div>
+    <div class="board">
+     <div class="col"><h5>Lead<span>29</span></h5><div class="dc"><b>Operating model review</b><small>Riverside Borough Council</small><div class="ft">£95k<span class="pr">Kindra 22%</span></div></div><div class="dc"><b>Intro via Dr Amira Patel</b><small>Valewick NHS Trust · badge scan</small><div class="ft">New<span class="av" style="background:#1098ad">AP</span></div></div></div>
+     <div class="col"><h5>Qualified<span>14</span></h5><div class="dc"><b>Benefits realisation framework</b><small>Moorholme Partnership</small><div class="ft">£60k<span class="pr">Kindra 41%</span></div></div><div class="dc"><b>Digital front door discovery</b><small>Oakbrook NHS FT</small><div class="ft">£180k<span class="pr">Kindra 38%</span></div></div></div>
+     <div class="col"><h5>Proposal<span>9</span></h5><div class="dc"><b>EPR go-live assurance</b><small>Northgate Hospitals</small><div class="ft">£47k<span class="pr">Kindra 64%</span></div></div><div class="dc"><b>Transformation PMO phase 2</b><small>Valewick ICB</small><div class="ft">£59k<span class="pr">Kindra 71%</span></div></div></div>
+     <div class="col"><h5>Won<span>97</span></h5><div class="dc"><b>Integrated care strategy</b><small>Elmhurst ICB · plan created</small><div class="ft">£120k<span class="av" style="background:#0c8f7c">PS</span></div></div></div>
+    </div>
+   </div>
+   <div class="side">
+    <h6>Today</h6>
+    <div class="ev"><time>09:30</time><p><b>Quarterly review</b><span>Brightcroft Equity · brief ready</span></p></div>
+    <div class="ev"><time>14:00</time><p><b>Scoping session</b><span>Southstead Digital · 2 open deals</span></p></div>
+    <div class="ip"><small><svg width="14" height="14" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#1098ad"/></svg>Kindra Insight</small><b>Moorholme appoints a new chief executive</b><p>“How is the team preparing for the first 100 days?”</p></div>
+    <div class="qq"><small>Review queue · 4 waiting</small><b>Oakhurst is going quiet. A warm check-in is drafted.</b><span>Open draft</span></div>
+   </div>
+  </div>
+ </div></div>
+</section>
+
+<style>
+#tick{background:var(--night);color:#8f95b4;padding:30px 0 34px;overflow:hidden;border-top:1px solid rgba(255,255,255,.06)}
+#tick p{text-align:center;font-size:13.5px;margin-bottom:18px;color:#6f7598}
+.mq{display:flex;gap:56px;width:max-content;animation:mq 48s linear infinite}
+.mq span{font:400 26px var(--h);white-space:nowrap;display:flex;align-items:center;gap:56px;color:#c3c7e0}
+.mq span::after{content:'';width:6px;height:6px;border-radius:50%;background:var(--k)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<section id="tick" aria-label="What Kindra replaces">
+ <p>One platform in place of the tools your firm juggles today</p>
+ <div class="mq" aria-hidden="true" id="mq"></div>
+</section>
+
+<style>
+#crm{background:var(--bg)}
+.crmh{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end}
+.crmh .lead{margin-top:0}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(230px,auto);gap:14px;margin-top:56px}
+.bx{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:26px;overflow:hidden;display:flex;flex-direction:column;gap:10px;transition:transform .6s cubic-bezier(.16,.8,.2,1),box-shadow .6s,opacity 1.2s cubic-bezier(.16,.8,.2,1) var(--d,0s)}
+.bx:hover{box-shadow:0 30px 60px light-dark(rgba(20,25,60,.08),rgba(0,0,0,.4))}
+.bx h3{font-size:clamp(26px,2.3vw,34px)}
+.bx p{color:var(--mute);font-size:15px;max-width:440px}
+.bx .vis{margin-top:auto}
+.b1{grid-column:span 4;grid-row:span 2;background:var(--night);color:#fff;color-scheme:dark;border-color:transparent}.b1 p{color:#a7add0}
+.b2{grid-column:span 2;grid-row:span 2}
+.b3,.b4,.b5{grid-column:span 2}
+.b6,.b7{grid-column:span 3}
+.phone{width:210px;height:390px;margin:10px auto 0;border-radius:36px;background:#fff;border:8px solid #22263a;box-shadow:0 30px 60px rgba(0,0,0,.5);padding:30px 14px 14px;position:relative;display:flex;flex-direction:column;gap:10px;color:#0e1120;color-scheme:light;flex:none}
+.phone::before{content:'';position:absolute;top:10px;left:50%;width:60px;height:9px;margin-left:-30px;border-radius:6px;background:#22263a}
+.phone small{font-size:11px;color:#8a8fa6;font-weight:600}
+.badge{border-radius:14px;padding:16px 10px;text-align:center;background:linear-gradient(160deg,#e9ebff,#fff);border:1px solid #e3e5ef;position:relative;overflow:hidden}
+.badge b{display:block;font-size:14px}.badge span{display:block;font-size:11px;color:#6a6f86}
+.badge::after{content:'';position:absolute;left:8%;right:8%;height:2px;background:#4f5df5;box-shadow:0 0 14px #4f5df5;top:0;animation:scan 2.6s ease-in-out infinite alternate}
+@keyframes scan{to{top:100%}}
+.pres{background:#f2f3fa;border-radius:12px;padding:10px;font-size:11.5px;line-height:1.45}.pres b{display:block;font-size:12px}
+.pbtn{margin-top:auto;background:#0e1120;color:#fff;border-radius:999px;padding:10px;text-align:center;font-size:12px;font-weight:600}
+.b1 .cols{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;flex:1}
+.flist{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.flist li{display:grid;grid-template-columns:22px 1fr;gap:10px;font-size:15px;color:#d5d8ec}.flist svg{color:var(--k2);margin-top:3px}
+.mini{background:var(--soft);border-radius:16px;padding:12px 14px;font-size:13px}
+.mini+.mini{margin-top:8px}.mini b{display:block;font-weight:600}.mini span{color:var(--mute);font-size:12px}
+.wave{display:flex;align-items:center;gap:3px;height:48px}.wave i{flex:1;max-width:5px;border-radius:3px;background:var(--k);animation:wv 1.1s ease-in-out infinite alternate}
+@keyframes wv{from{height:18%}to{height:100%}}
+.hring{width:90px;height:90px;border-radius:50%;background:conic-gradient(#f59f00 0 59%,var(--soft) 0);display:grid;place-items:center;flex:none}.hring b{width:72px;height:72px;border-radius:50%;background:var(--panel);display:grid;place-items:center;font:400 28px var(--h)}
+.mbar{display:grid;grid-template-columns:96px 1fr 44px;gap:10px;align-items:center;font-size:12.5px;color:var(--mute);padding:4px 0}.mbar i{height:8px;border-radius:5px;background:var(--soft);overflow:hidden}.mbar em{display:block;height:100%;border-radius:5px;background:var(--k)}.mbar b{color:var(--ink);text-align:right;font-weight:600}
+@media(max-width:980px){.crmh{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.b1,.b2,.b3,.b4,.b5,.b6,.b7{grid-column:span 2;grid-row:auto}.b1 .cols{grid-template-columns:1fr}}
+@media(min-width:620px) and (max-width:980px){.b3,.b4,.b5,.b6,.b7{grid-column:span 1}}
+</style>
+<section id="crm" class="band">
+ <div class="wrap">
+  <div class="crmh">
+   <div><p class="kick rv">Kindra Connect</p><h2 class="h2 rv">A CRM your partners will actually use.</h2></div>
+   <p class="lead rv">Most CRMs were built for teams selling software. Kindra Connect is built for firms that sell expertise: relationships that last years, bids that take months, and work that has to be delivered and invoiced once it is won.</p>
+  </div>
+  <div class="bento">
+   <div class="bx b1 rv"><div class="cols"><div><h3>Conference mode</h3><p style="margin-top:10px">Snap a badge or a business card at an event. Kindra reads it, researches the person and drafts the lead and a personal follow-up, ready before you're back in the office.</p><ul class="flist"><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Voice notes against every person you meet</span></li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Share your own card with a QR code</span></li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>See the pipeline every event created</span></li></ul></div>
+    <div class="phone"><small>Digital Health Summit · 14 met</small><div class="badge"><b>Dr Amira Patel</b><span>Chief Nursing Information Officer</span><span>Valewick NHS Trust</span></div><div class="pres"><b>Researched</b>12 years in nursing informatics. Leading an EPR optimisation programme.</div><div class="pres"><b>Lead drafted</b>Follow-up email ready in Outlook</div><div class="pbtn">Scan next badge</div></div></div></div>
+   <div class="bx b2 rv" style="--d:.1s"><h3>Your inbox, turned into pipeline</h3><p>Kindra reads the emails you choose and suggests new contacts, leads and deals. Nothing is added until you say yes.</p><div class="vis"><div class="mini"><b>Helen Marsh</b><span>“Could you quote for a benefits review?”</span></div><div class="mini" style="background:color-mix(in srgb,var(--k) 10%,var(--panel))"><b>Suggested deal · Benefits review</b><span>Moorholme · £60k · approve or edit</span></div><div class="mini"><b>Suggested contact</b><span>Helen Marsh, Director of Strategy</span></div></div></div>
+   <div class="bx b3 rv"><h3>Briefed for every meeting</h3><p>Who is coming, open deals, live work, money owed and three questions to ask.</p><div class="vis mini"><b>Quarterly review · 09:30</b><span>3 attendees · 1 open deal · £11k owed</span></div></div>
+   <div class="bx b4 rv" style="--d:.08s"><h3>Debriefs that keep promises</h3><p>Talk for a minute after a meeting. Kindra logs the promises and drafts the follow-up.</p><div class="vis wave" aria-hidden="true" id="wave"></div></div>
+   <div class="bx b5 rv" style="--d:.16s"><h3>Relationships that never go cold</h3><p>Health scores, the warmest route in, and people followed when they change jobs.</p><div class="vis" style="display:flex;gap:14px;align-items:center"><div class="hring"><b>59</b></div><span style="font-size:13px;color:var(--mute)">Quiet for 3 weeks. Priya knows the new chief executive.</span></div></div>
+   <div class="bx b6 rv"><h3>Delivery, resourcing and margin</h3><p>Won work becomes projects with timesheets, capacity and margin watch, so overruns show while there is still time to fix them.</p><div class="vis"><div class="mbar">Days used<i><em style="width:43%"></em></i><b>43%</b></div><div class="mbar">Work done<i><em style="width:48%;background:var(--del)"></em></i><b>48%</b></div><div class="mbar">Team booked<i><em style="width:71%;background:var(--win)"></em></i><b>71%</b></div></div></div>
+   <div class="bx b7 rv" style="--d:.1s"><h3>Finance and a client portal, built in</h3><p>Invoices from milestones or time, debtors chased with drafted emails, and a portal where clients follow their projects, sign off milestones and approve changes.</p><div class="vis" style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div class="mini" style="margin:0"><b>£324k owed</b><span>£145k overdue · chase drafted</span></div><div class="mini" style="margin:0"><b>Discovery signed off</b><span>By the client, in their portal</span></div></div></div>
+  </div>
+ </div>
+</section>
+
+<style>
+#say{background:var(--bg);padding-block:clamp(30px,5vw,80px) clamp(70px,9vw,130px)}
+#say p{font:400 clamp(32px,4.4vw,62px)/1.12 var(--h);letter-spacing:-.015em;max-width:1120px}
+#say p span{color:light-dark(#cfccc2,#323a58);transition:color .5s}
+#say p span.on{color:var(--ink)}
+</style>
+<section id="say" class="band"><div class="wrap"><p id="sayp">Start with the CRM. Everything else plugs straight into it, so a signal becomes a conversation, a conversation becomes a bid, a win becomes a plan, and the people doing the work get better every time.</p></div></section>
+
+<style>
+#suite{background:var(--night);color:#eef0f7;color-scheme:dark}
+#suite .lead{color:#a7add0}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(30px,5vw,80px);margin-top:40px}
+.step{min-height:80vh;display:flex;flex-direction:column;justify-content:center;gap:14px;opacity:.25;transition:opacity .7s}
+.step.on{opacity:1}
+.step .nm{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:600}
+.step h3{font-size:clamp(36px,4vw,58px)}
+.step p{color:#a7add0;font-size:17px;max-width:480px}
+.step ul{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:10px;color:#d5d8ec;font-size:15px}
+.step li{display:grid;grid-template-columns:22px 1fr;gap:10px}.step li svg{color:var(--c);margin-top:3px}
+.stage2{position:sticky;top:14vh;height:72vh;border-radius:30px;background:#11172d;border:1px solid rgba(255,255,255,.07);overflow:hidden;align-self:start}
+.scene{position:absolute;inset:0;display:grid;place-items:center;padding:8%;opacity:0;transform:scale(.97) translateY(14px);transition:opacity .9s cubic-bezier(.16,.8,.2,1),transform .9s cubic-bezier(.16,.8,.2,1);background:radial-gradient(70% 60% at 50% 40%,color-mix(in srgb,var(--c) 24%,transparent),transparent 70%)}
+.scene.on{opacity:1;transform:none}
+.sc{width:min(440px,100%);display:grid;gap:10px}
+.sr{display:flex;gap:12px;align-items:center;background:#1b2240;border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:13px 14px;font-size:13.5px;color:#eef0f7}
+.sr i{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 22%,#1b2240);color:var(--c);font-style:normal;flex:none;font-weight:700}
+.sr b{display:block;font-weight:600}.sr small{display:block;color:#9aa1c4;font-size:12px}
+.sr .r{margin-left:auto;font-weight:600;color:var(--c)}
+.sq{background:#1b2240;border-radius:16px;padding:14px;border-left:3px solid var(--c);font-size:14px;color:#d5d8ec}.sq small{display:block;color:#9aa1c4;font-size:11.5px;font-weight:600;margin-bottom:4px}
+.big{font:italic 400 22px/1.35 var(--h);color:#fff}
+.ring2{width:150px;height:150px;border-radius:50%;background:conic-gradient(var(--c) 0 82%,#1b2240 0);display:grid;place-items:center;margin:6px auto 0}.ring2 b{width:120px;height:120px;border-radius:50%;background:#11172d;display:grid;place-items:center;font:400 40px var(--h)}
+.stk2{position:relative;height:250px}.stk2 span{position:absolute;width:42%;padding:12px;border-radius:7px;color:#14151c;font-size:13px;font-weight:500;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.gan{display:grid;gap:10px;background:#1b2240;border-radius:16px;padding:16px}.gan div{display:grid;grid-template-columns:80px 1fr;gap:10px;align-items:center;font-size:12.5px;color:#9aa1c4}.gan i{height:12px;border-radius:6px;background:#11172d;position:relative}.gan em{position:absolute;height:100%;border-radius:6px;background:var(--c)}
+.sb{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center;font-size:13.5px;background:#1b2240;border-radius:14px;padding:12px 14px}.sb i{height:9px;border-radius:5px;background:#11172d;overflow:hidden;display:block}.sb em{display:block;height:100%;border-radius:5px;background:var(--c)}
+.mob{display:none}
+@media(max-width:900px){.story{grid-template-columns:1fr}.stage2{display:none}.step{min-height:0;opacity:1;padding:34px 0;border-top:1px solid rgba(255,255,255,.08)}.mob{display:block;margin-top:14px;border-radius:24px;background:#11172d;padding:22px;position:relative;overflow:hidden}.mob .scene{position:relative;opacity:1;transform:none;padding:0;background:none}}
+</style>
+<section id="suite" class="band">
+ <div class="wrap">
+  <p class="kick rv" style="color:var(--k2)">The Kindra suite</p>
+  <h2 class="h2 rv" style="max-width:900px">Then add the tools that make your CRM work harder.</h2>
+  <p class="lead rv">Each one is sold on its own and built on the same client record. Follow one opportunity from a whisper in the market to a team that grew by delivering it.</p>
+  <div class="story"><div class="steps" id="steps"></div><div class="stage2" id="stage2" aria-hidden="true"></div></div>
+ </div>
+</section>
+
+<style>
+#ai{background:var(--bg)}
+.aig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center}
+.queue{background:var(--night);color:#eef0f7;color-scheme:dark;border-radius:30px;padding:20px;box-shadow:0 40px 80px light-dark(rgba(20,25,60,.18),rgba(0,0,0,.5))}
+.qh{display:flex;justify-content:space-between;align-items:center;padding:4px 6px 10px;font-size:13px;color:#9aa1c4}.qh b{font:400 24px var(--h);color:#fff}
+.qi{background:#1b2240;border-radius:18px;padding:14px;margin-top:10px;border:1px solid rgba(255,255,255,.05)}
+.qi b{display:block;font-size:14.5px}.qi small{color:#9aa1c4;font-size:12.5px}
+.qi p{margin-top:10px;font-size:13.5px;color:#d5d8ec;background:#11172d;border-radius:12px;padding:10px 12px}
+.qs{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;font-size:12px;color:var(--k2)}
+.qb{display:flex;gap:8px;margin-top:12px}.qb span{font-size:12.5px;font-weight:600;padding:8px 14px;border-radius:999px;background:#fff;color:#0e1120}.qb span+span{background:transparent;color:#9aa1c4;border:1px solid rgba(255,255,255,.14)}
+.princ{display:grid;gap:26px;margin-top:36px}
+.princ div{display:grid;grid-template-columns:48px 1fr;gap:16px}
+.princ i{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:var(--panel);border:1px solid var(--line);color:var(--k);font-style:normal}
+.princ b{display:block;font-size:17px}.princ span{color:var(--mute);font-size:15px}
+.note{margin-top:12px;font-size:13px;color:var(--mute)}
+@media(max-width:900px){.aig{grid-template-columns:1fr}}
+</style>
+<section id="ai" class="band">
+ <div class="wrap aig">
+  <div>
+   <p class="kick rv">AI, done properly</p>
+   <h2 class="h2 rv">It prepares. You decide.</h2>
+   <p class="lead rv">Kindra's agents work through the night on the jobs nobody gets to: chasing stale deals, writing status reports, spotting tenders and drafting check-ins. Every draft waits in your review queue with the sources it used.</p>
+   <div class="princ">
+    <div class="rv"><i><svg class="i" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></i><p><b>Nothing goes out without you</b><span>Kindra writes drafts, never sends. Emails open in your own Outlook or Gmail.</span></p></div>
+    <div class="rv" style="--d:.08s"><i><svg class="i" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></i><p><b>Every answer shows its working</b><span>Drafts link to the deals, tasks and sources they came from.</span></p></div>
+    <div class="rv" style="--d:.16s"><i><svg class="i" viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></i><p><b>Your data stays yours</b><span>Each firm's workspace is kept separate, and your data is not used to train shared models.</span></p></div>
+   </div>
+  </div>
+  <div class="rv" style="--d:.1s">
+   <div class="queue" aria-label="Example review queue">
+    <div class="qh"><b>Review queue</b><span>4 waiting</span></div>
+    <div class="qi"><b>Status report: Office move to Temple Quay</b><small>Status writer · this morning</small><p>On track, 33% complete. Done this week: heads of terms agreed. Next: landlord sign-off and the fit-out tender.</p><div class="qs"><span>Based on 6 tasks completed</span><span>2 benefit measures</span></div><div class="qb"><span>Save to the plan</span><span>Dismiss</span></div></div>
+    <div class="qi"><b>Oakhurst is going quiet</b><small>Relationship keeper · no contact for 24 days</small><div class="qb"><span>Open as email draft</span><span>Dismiss</span></div></div>
+    <div class="qi"><b>New fit: PMO for community services</b><small>Tender radar · fit 82 · closes in 19 days</small><div class="qb"><span>Track as a bid</span><span>Dismiss</span></div></div>
+   </div>
+   <p class="note">Example drafts shown for illustration.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+#switch{background:var(--panel);border-block:1px solid var(--line)}
+.swg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,80px);align-items:start}
+.tl{position:relative;display:grid;margin-top:6px}
+.tl::before{content:'';position:absolute;left:23px;top:10px;bottom:30px;width:2px;background:linear-gradient(var(--k),var(--del))}
+.tli{position:relative;display:grid;grid-template-columns:48px 1fr;gap:18px;padding:0 0 30px}
+.tli i{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--panel);border:2px solid var(--k);color:var(--k);font-style:normal;z-index:1}
+.tli i svg{width:20px;height:20px}
+.tli b{display:block;font-family:var(--h);font-weight:400;font-size:28px;line-height:1.1}
+.tli span{color:var(--mute);font-size:15px;display:block;margin-top:4px}
+.tli em{font-style:normal;font-size:12.5px;font-weight:600;color:var(--k);display:block;margin-top:6px}
+.from{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.from span{font-size:14px;font-weight:500;padding:10px 16px;border-radius:14px;background:var(--soft);color:var(--mute)}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
+.path{border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.path.a{background:var(--soft)}.path.b{background:var(--night);color:#eef0f7;color-scheme:dark}
+.path h3{font-size:32px}.path p{font-size:15.5px;opacity:.82;margin-bottom:10px}
+.path .btn{align-self:flex-start;margin-top:auto}.path.b .btn{background:#fff;color:#0e1120}
+@media(max-width:900px){.swg{grid-template-columns:1fr}.paths{grid-template-columns:1fr}}
+</style>
+<section id="switch" class="band">
+ <div class="wrap">
+  <div class="swg">
+   <div>
+    <p class="kick rv">Switching to Kindra</p>
+    <h2 class="h2 rv">Leave your old CRM behind. We'll carry everything across.</h2>
+    <p class="lead rv">Moving CRM is the part everyone dreads, so we do it with you. Your clients, contacts, deals, projects and history come across checked and complete, and your teams are trained before you switch over.</p>
+    <div class="from rv"><span>Salesforce</span><span>HubSpot</span><span>Dynamics 365</span><span>Pipedrive</span><span>Zoho</span><span>Spreadsheets</span></div>
+   </div>
+   <div class="tl">
+    <div class="tli rv"><i><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></i><p><b>Discovery</b><span>We map your current CRM, spreadsheets and the way your teams really work.</span><em>Week 1</em></p></div>
+    <div class="tli rv" style="--d:.08s"><i><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h6"/></svg></i><p><b>Mapping</b><span>Every field, stage and custom record matched to its place in Kindra, signed off by you.</span><em>Weeks 1 to 2</em></p></div>
+    <div class="tli rv" style="--d:.16s"><i><svg class="i" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></i><p><b>Migration</b><span>Clients, contacts, deals, projects, invoices and history moved, then checked together.</span><em>Weeks 2 to 3</em></p></div>
+    <div class="tli rv" style="--d:.24s"><i><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7"/></svg></i><p><b>Training and go-live</b><span>Team by team, with tutorials built into every product and someone on hand.</span><em>Weeks 3 to 4</em></p></div>
+   </div>
+  </div>
+  <div class="paths">
+   <div class="path a rv"><h3>On your own or a small team?</h3><p>Sign up and start the same afternoon. Monthly per-person licences, like Microsoft 365. No contract, cancel any time.</p><a class="btn pri" href="#start" data-tab="solo">Start free</a></div>
+   <div class="path b rv" style="--d:.1s"><h3>Moving a whole firm?</h3><p>A guided migration, rollout and training, with volume pricing that gets better the more of the firm and the suite you bring.</p><a class="btn" href="#start" data-tab="demo">Talk to us</a></div>
+  </div>
+ </div>
+</section>
+
+<style>
+#pricing{background:var(--bg)}
+.ph2{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.bill{display:inline-flex;padding:4px;border-radius:999px;background:var(--panel);border:1px solid var(--line)}
+.bill button{border:0;background:none;padding:10px 18px;border-radius:999px;font:600 14px var(--f);color:var(--mute);cursor:pointer;min-height:44px}
+.bill button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+.tier{background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.tier.hi{background:var(--night);color:#eef0f7;color-scheme:dark;border-color:transparent;box-shadow:0 30px 70px rgba(79,93,245,.25)}
+.tier h3{font-size:32px}.tier .w{font-size:14px;color:var(--mute);min-height:44px}.tier.hi .w{color:#a7add0}
+.price{font:400 52px/1 var(--h)}.price small{font:500 13px var(--f);color:var(--mute);margin-left:6px}.tier.hi .price small{color:#a7add0}
+.tier ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:10px;font-size:14.5px}
+.tier li{display:grid;grid-template-columns:20px 1fr;gap:8px}.tier li svg{width:16px;height:16px;color:var(--k);margin-top:3px}.tier.hi li svg{color:var(--k2)}
+.tier .btn{margin-top:auto}.tier.hi .btn{background:#fff;color:#0e1120}
+.calc{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px;margin-top:18px;background:var(--panel);border-radius:28px;border:1px solid var(--line);padding:clamp(20px,3vw,34px)}
+.calc h3{font-size:32px}
+.cprods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:18px}
+.cp{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;border:1px solid var(--line);cursor:pointer;min-height:54px;transition:border-color .3s,background .3s}
+.cp:has(input:checked){border-color:color-mix(in srgb,var(--pc) 55%,var(--line));background:color-mix(in srgb,var(--pc) 7%,transparent)}
+.cp input{width:18px;height:18px;accent-color:var(--pc)}.cp span{flex:1;font-weight:600;font-size:14.5px}.cp small{color:var(--mute);font-size:13px}
+.crow{display:flex;align-items:center;gap:14px;margin-top:20px;flex-wrap:wrap}.crow label{font-weight:600;font-size:14.5px}
+#seats{flex:1;min-width:180px;accent-color:var(--k);height:44px}#seatn{font:400 30px var(--h);min-width:50px;text-align:right}
+.sw{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14.5px;cursor:pointer;min-height:44px}
+.sw input{appearance:none;width:46px;height:28px;border-radius:999px;background:var(--line);position:relative;cursor:pointer;transition:background .3s}
+.sw input::after{content:'';position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:left .3s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.sw input:checked{background:var(--k)}.sw input:checked::after{left:21px}
+.sum{background:var(--night);color:#eef0f7;color-scheme:dark;border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.sum .tot{font:400 clamp(48px,5vw,66px)/1 var(--h)}.sum .per{color:#a7add0;font-size:14px}
+.sum .lines{font-size:14px;display:grid;gap:6px;margin:8px 0;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}.sum .lines div{display:flex;justify-content:space-between;gap:10px}
+.sum .msg{font-size:14px;padding:12px 14px;border-radius:14px;background:#1b2240}.sum a{color:var(--k2)}
+.pnote{margin-top:14px;font-size:13px;color:var(--mute)}
+@media(max-width:1080px){.tiers{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){.calc{grid-template-columns:1fr}}
+@media(max-width:560px){.tiers,.cprods{grid-template-columns:1fr}}
+</style>
+<section id="pricing" class="band">
+ <div class="wrap">
+  <div class="ph2"><div><p class="kick rv">Pricing</p><h2 class="h2 rv">A licence per person.<br>Nothing complicated.</h2></div><div class="bill rv" role="group" aria-label="Billing"><button id="bm" aria-pressed="true">Monthly</button><button id="ba" aria-pressed="false">Annual, save 10%</button></div></div>
+  <div class="tiers">
+   <div class="tier rv"><h3>Free</h3><p class="w">For a founder or a small team getting organised.</p><div class="price">£0<small>up to 3 people</small></div><ul><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Kindra Connect, the CRM</span></li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Contacts, deals and pipeline</span></li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Projects, invoices and a client portal</span></li></ul><a class="btn pri" href="#start" data-tab="solo">Start free</a></div>
+   <div class="tier rv" style="--d:.06s"><h3>Premium</h3><p class="w">The CRM, plus any of the suite, per person.</p><div class="price"><span data-p="14">£14</span><small>Connect, per person a month</small></div><ul><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Unlimited people and records</span></li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Add Win, Shape, Deliver or Grow</span></li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Core suite bundle <span data-p="48">£48</span> instead of <span data-p="60">£60</span></span></li></ul><a class="btn pri" href="#calc">Price it up</a></div>
+   <div class="tier hi rv" style="--d:.12s"><h3>Premium AI</h3><p class="w">Everything in Premium, with Claude working across every product.</p><div class="price"><span data-p="15">+£15</span><small>per person a month</small></div><ul><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Agents, review queue and Ask Kindra</span></li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Conference mode, inbox capture and debriefs</span></li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Kindra Insight available, <span data-p="16">£16</span> a person</span></li></ul><a class="btn" href="#start" data-tab="solo">Start with AI</a></div>
+   <div class="tier rv" style="--d:.18s"><h3>Enterprise</h3><p class="w">For firms moving their whole CRM and ways of working.</p><div class="price" style="font-size:42px">Let's talk</div><ul><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Full data migration, done with you</span></li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Volume pricing across the suite</span></li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span>Single sign-on and a named contact</span></li></ul><a class="btn pri" href="#start" data-tab="demo">Talk to us</a></div>
+  </div>
+  <div class="calc rv" id="calc">
+   <div><h3>What would it cost your firm?</h3><div class="cprods" id="cprods"></div><div class="crow"><label for="seats">People</label><input type="range" id="seats" min="1" max="250" value="12"><span id="seatn">12</span></div><label class="sw"><input type="checkbox" id="aion" checked> Add Premium AI</label></div>
+   <div class="sum" aria-live="polite"><span class="per" id="cper">per month</span><div class="tot" id="ctot">£0</div><span class="per" id="cpp"></span><div class="lines" id="clines"></div><div class="msg" id="cmsg"></div></div>
+  </div>
+  <p class="pnote">Prices exclude VAT and are indicative while Kindra is in early access.</p>
+ </div>
+</section>
+
+<style>
+#faq{background:var(--panel);border-top:1px solid var(--line)}
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,80px)}
+details{border-top:1px solid var(--line);padding:20px 0}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';font:300 28px/1 var(--f);color:var(--mute);transition:transform .4s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:10px;color:var(--mute);font-size:15.5px;max-width:640px}
+@media(max-width:900px){.faq{grid-template-columns:1fr}}
+</style>
+<section id="faq" class="band"><div class="wrap faq"><div><h2 class="h2 rv">Questions.</h2><p class="lead rv">Anything else, <a href="#start" data-tab="demo">ask us</a>.</p></div><div id="faqs"></div></div></section>
+
+<style>
+#start{background:var(--night);color:#eef0f7;color-scheme:dark;position:relative;overflow:hidden;isolation:isolate}
+#start .aur{display:none}
+#start .lead{color:#a7add0}
+.stg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,80px);align-items:start}
+.fcard{background:#fff;color:#0e1120;color-scheme:light;border-radius:30px;padding:clamp(20px,3vw,34px);box-shadow:0 40px 90px rgba(0,0,0,.45)}
+.ftabs{display:flex;padding:4px;border-radius:999px;background:#f0eee8;margin-bottom:22px}
+.ftabs button{flex:1;border:0;background:none;border-radius:999px;padding:10px 12px;font:600 14.5px var(--f);color:#6a6f86;cursor:pointer;min-height:44px}
+.ftabs button[aria-selected=true]{background:#fff;color:#0e1120;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}form .full{grid-column:1/-1}
+label.f{display:grid;gap:6px;font-size:14px;font-weight:600}
+input[type=text],input[type=email],select,textarea{font:16px var(--f);color:#0e1120;background:#f7f6f2;border:1px solid #e3e0d7;border-radius:14px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chk{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:500;padding:8px 12px;border:1px solid #e3e0d7;border-radius:12px;cursor:pointer;min-height:44px}.chk input{width:17px;height:17px;accent-color:var(--k)}
+.fine{font-size:13px;color:#6a6f86}
+.fcard .btn.pri{background:#0e1120;color:#fff}
+.done{display:none;text-align:center;padding:40px 10px}.done.show{display:block}.done h3{font-size:40px}.done p{color:#6a6f86;margin-top:10px}
+.sigs{display:grid;gap:12px;margin-top:34px}
+.sigs>div{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08)}
+.sigs b{display:block}.sigs span{color:#a7add0;font-size:14px}.sigs .btn{margin-left:auto;min-height:42px}
+@media(max-width:900px){.stg{grid-template-columns:1fr}}
+@media(max-width:520px){form{grid-template-columns:1fr}.sigs>div{flex-wrap:wrap}.sigs .btn{margin-left:0}}
+</style>
+<section id="start" class="band">
+ <div class="aur" aria-hidden="true"><i></i><i></i><i></i></div>
+ <div class="wrap stg">
+  <div>
+   <h2 class="h2 rv">See your firm in Kindra.</h2>
+   <p class="lead rv">Start free on your own in a couple of minutes, or tell us about your firm and we'll show you Kindra with your kind of work in it.</p>
+   <div class="sigs">
+    <div class="rv"><svg width="40" height="40" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#4f5df5"/><path d="M9 23 23 9M9 15l8 8M15 9l8 8M9 9l14 14" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="23" cy="9" r="3.4" fill="#f2c14a"/></svg><p><b>Already using Kindra?</b><span>Sign in to your workspace.</span></p><a class="btn gh" href="https://claude.ai/artifact/2aEp2vc7mW9Xq59EQZhWvJ" target="_blank" rel="noopener">Sign in</a></div>
+    <div class="rv" style="--d:.08s"><svg class="i" viewBox="0 0 24 24" style="width:40px;height:40px;padding:9px;border-radius:12px;background:rgba(255,255,255,.08);color:var(--k2)"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><p><b>A client of a Kindra firm?</b><span>Open your client portal.</span></p><a class="btn gh" href="https://claude.ai/artifact/2aEp2vc7mW9Xq59EQZhWvJ" target="_blank" rel="noopener">Client portal</a></div>
+   </div>
+  </div>
+  <div class="fcard rv" style="--d:.1s">
+   <div class="ftabs" role="tablist"><button id="t-demo" role="tab" aria-selected="true">Book a demo</button><button id="t-solo" role="tab" aria-selected="false">Start free</button></div>
+   <form id="f" name="kindra-enquiry">
+    <input type="hidden" name="type" id="ftype" value="Book a demo"><p hidden><label>Leave blank <input name="bot" id="bot"></label></p>
+    <label class="f">Your name<input type="text" id="fname" name="name" autocomplete="name" required></label>
+    <label class="f">Work email<input type="email" id="femail" name="email" autocomplete="email" required></label>
+    <label class="f">Company<input type="text" id="fco" name="company" autocomplete="organization"></label>
+    <label class="f">Team size<select id="fsize" name="size"><option>Just me</option><option>2 to 10</option><option selected>11 to 50</option><option>51 to 250</option><option>More than 250</option></select></label>
+    <label class="f full demo-only">Your CRM today<select id="ffrom" name="current_crm"><option>Spreadsheets</option><option>Salesforce</option><option>HubSpot</option><option>Dynamics 365</option><option>Pipedrive</option><option>Something else</option><option>Nothing yet</option></select></label>
+    <div class="full"><p style="font-size:14px;font-weight:600;margin-bottom:8px">Interested in</p><div class="chips" id="fprods"></div></div>
+    <label class="f full">Anything we should know?<textarea id="fmsg" name="message" placeholder="Tell us about your firm and what you use today."></textarea></label>
+    <div class="full" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><button class="btn pri" type="submit" id="fsub">Request a demo</button><span class="fine">We'll only use your details to reply to you.</span></div>
+   </form>
+   <div class="done" id="fdone" role="status"><h3>Thank you.</h3><p id="fdonep">We'll be in touch within one working day.</p><button class="btn pri" id="fagain" style="margin-top:18px">Send another</button></div>
+  </div>
+ </div>
+</section>
+
+<style>
+footer{background:var(--night);color:#a7add0;color-scheme:dark;padding:20px max(5vw,18px) 34px;border-top:1px solid rgba(255,255,255,.06);overflow:hidden}
+.fg{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:30px;padding-top:40px}
+footer h4{margin:0 0 12px;font-size:14px;color:#fff;font-weight:600}
+footer a{display:block;text-decoration:none;color:#a7add0;font-size:14.5px;padding:5px 0}footer a:hover{color:#fff}
+footer .fp{font-size:14px;color:#7f86a8;max-width:320px}
+.wm{max-width:1240px;margin:40px auto 0;font:400 clamp(90px,19vw,280px)/.85 var(--h);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.14);text-align:center;user-select:none}
+.fb{max-width:1240px;margin:24px auto 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:#6f7598}
+@media(max-width:760px){.fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}}
+</style>
+<footer>
+ <div class="fg">
+  <div><a class="brand" href="#top" style="color:#fff;margin-bottom:12px;display:flex"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#4f5df5"/><path d="M9 23 23 9M9 15l8 8M15 9l8 8M9 9l14 14" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="23" cy="9" r="3.4" fill="#f2c14a"/></svg>Kindra</a><p class="fp">The CRM for consultancies and professional services firms, with everything else your firm needs built on top.</p></div>
+  <div><h4>Products</h4><a href="#crm">Kindra Connect</a><a href="#suite" data-step="0">Kindra Insight</a><a href="#suite" data-step="1">Kindra Win</a><a href="#suite" data-step="2">Kindra Shape</a><a href="#suite" data-step="3">Kindra Deliver</a><a href="#suite" data-step="4">Kindra Grow</a></div>
+  <div><h4>Kindra</h4><a href="#ai">AI</a><a href="#switch">Switching CRM</a><a href="#pricing">Pricing</a><a href="#start" data-tab="demo">Book a demo</a></div>
+  <div><h4>Sign in</h4><a href="https://claude.ai/artifact/2aEp2vc7mW9Xq59EQZhWvJ" target="_blank" rel="noopener">Your workspace</a><a href="https://claude.ai/artifact/2aEp2vc7mW9Xq59EQZhWvJ" target="_blank" rel="noopener">Client portal</a><a href="#faq">Security and privacy</a></div>
+ </div>
+ <div class="wm" aria-hidden="true">Kindra</div>
+ <div class="fb"><span>© 2026 Kindra</span><span>Made in the UK</span></div>
+</footer>
+
+<style id="skytheme">
+/* Kindra's sky: the same light, airy palette as the app */
+:root{--skyt:light-dark(#b6d0f0,#1b2540);--skym:light-dark(#d3e2f5,#161c2c);--skyb:light-dark(#eef1f2,#0f1117)}
+#top{background:linear-gradient(180deg,var(--skyt) 0,var(--skym) 45%,var(--skyb) 85%,var(--bg) 100%);color:var(--ink);color-scheme:inherit}
+#top .aur i:nth-child(1){background:radial-gradient(closest-side,light-dark(rgba(255,255,255,.9),rgba(79,93,245,.4)),transparent);opacity:.8}
+#top .aur i:nth-child(2){background:radial-gradient(closest-side,light-dark(rgba(143,227,239,.55),rgba(16,152,173,.35)),transparent)}
+#top .aur i:nth-child(3){background:radial-gradient(closest-side,light-dark(rgba(255,236,190,.55),rgba(242,193,74,.15)),transparent)}
+#top .grid{display:none}
+.clouds{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.clouds svg{position:absolute;opacity:light-dark(.95,.08);filter:blur(1px);will-change:transform}
+.clouds .c1{width:420px;top:16%;left:-6%;animation:drift 90s linear infinite}
+.clouds .c2{width:300px;top:8%;right:4%;animation:drift 120s linear infinite reverse}
+.clouds .c3{width:520px;top:46%;right:-10%;opacity:light-dark(.7,.06);animation:drift 140s linear infinite}
+.clouds .c4{width:260px;top:58%;left:6%;opacity:light-dark(.75,.06);animation:drift 110s linear infinite reverse}
+@keyframes drift{from{transform:translateX(-4vw)}to{transform:translateX(8vw)}}
+#top h1 .it{background:linear-gradient(100deg,light-dark(#2f3fd6,#c9cfff) 10%,light-dark(#4f5df5,#b9c1ff) 45%,light-dark(#0c8599,#8fe3ef) 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hsub{color:var(--mute)}.hnote{color:var(--mute)}
+.hbadge{color:var(--ink);background:light-dark(rgba(255,255,255,.65),rgba(255,255,255,.05));border-color:light-dark(rgba(255,255,255,.9),rgba(255,255,255,.1));backdrop-filter:blur(8px)}
+#top .btn.lt{background:var(--ink);color:var(--bg);box-shadow:0 12px 30px rgba(40,60,140,.22)}
+#top .btn.gh{background:light-dark(rgba(255,255,255,.6),transparent);border-color:light-dark(rgba(255,255,255,.95),rgba(255,255,255,.2))}
+.shot{background:#fff;border-color:light-dark(rgba(255,255,255,.95),rgba(255,255,255,.1));box-shadow:0 -10px 60px rgba(120,150,220,.35),0 40px 100px rgba(40,60,120,.22)}
+.shotw::after{background:linear-gradient(transparent,var(--bg))}
+#nav .bar{color:var(--ink)}#nav .btn{background:var(--ink);color:var(--bg)}
+#tick{background:var(--bg);border-top:0;color:var(--mute)}#tick p{color:var(--mute)}.mq span{color:light-dark(#8a8fa6,#7d84a6)}
+#suite{background:linear-gradient(180deg,var(--bg),light-dark(#dfe9f6,#121a30) 18%,light-dark(#dfe9f6,#121a30) 82%,var(--bg));color:var(--ink);color-scheme:inherit}
+#suite .lead,.step p{color:var(--mute)}#suite .kick{color:var(--k)!important}
+.step ul{color:var(--ink)}
+.stage2{background:light-dark(#fff,#11172d);border-color:light-dark(#fff,rgba(255,255,255,.07));box-shadow:0 30px 80px light-dark(rgba(50,80,160,.16),rgba(0,0,0,.4))}
+.mob{background:light-dark(#fff,#11172d)!important}
+.scene{background:radial-gradient(70% 60% at 50% 40%,color-mix(in srgb,var(--c) 12%,transparent),transparent 70%)}
+.sr,.sq,.gan,.sb{background:light-dark(#f4f6fb,#1b2240);color:var(--ink);border-color:light-dark(#e8ebf3,rgba(255,255,255,.06))}
+.sr small,.sq small,.gan div{color:var(--mute)}.sq{color:var(--ink)}.big{color:var(--ink)}
+.sr i{background:color-mix(in srgb,var(--c) 14%,light-dark(#fff,#1b2240))}
+.gan i,.sb i{background:light-dark(#e3e7f0,#11172d)}.ring2{background:conic-gradient(var(--c) 0 82%,light-dark(#e3e7f0,#1b2240) 0)}.ring2 b{background:light-dark(#fff,#11172d)}
+.stk2 span{box-shadow:0 8px 20px rgba(40,50,90,.12)}
+@media(max-width:900px){.step{border-top-color:var(--line)}}
+#start{background:linear-gradient(180deg,var(--bg),var(--skyt) 30%,var(--skym));color:var(--ink);color-scheme:inherit}
+#start .lead{color:var(--mute)}
+.sigs>div{background:light-dark(rgba(255,255,255,.6),rgba(255,255,255,.05));border-color:light-dark(rgba(255,255,255,.95),rgba(255,255,255,.08));backdrop-filter:blur(8px)}
+.sigs span{color:var(--mute)}
+.fcard{box-shadow:0 30px 80px rgba(40,60,130,.18)}
+@media (prefers-reduced-motion:reduce){.clouds svg{animation:none}}
+@media(max-width:430px){#top h1{font-size:43px}.mh .nb{display:none}.mh h4{font-size:20px}}
+@media(max-width:760px){.clouds .c1{width:200px;top:30%;left:-22%}.clouds .c2{width:150px;top:12%;right:-12%}.clouds .c3{width:240px;top:62%;right:-30%}.clouds .c4{display:none}}
+.clouds svg{opacity:light-dark(.8,.06)}.clouds .c3,.clouds .c4{opacity:light-dark(.6,.05)}
+</style>
+<style id="scenes2">
+.step{min-height:72vh}
+.stage2{top:12vh;height:76vh;padding:0;background:transparent!important;border:0!important;box-shadow:none!important;overflow:visible}
+.scene{padding:0;place-items:center;background:none}
+.win{width:100%;max-width:600px;border-radius:22px;background:light-dark(#fff,#151b2e);border:1px solid light-dark(rgba(255,255,255,.9),rgba(255,255,255,.08));box-shadow:0 40px 90px light-dark(rgba(40,60,130,.18),rgba(0,0,0,.5)),0 2px 6px rgba(20,30,70,.06);overflow:hidden;color:var(--ink);text-align:left;--wl:light-dark(#eef0f5,#232a44);--ws:light-dark(#f6f7fb,#1b2238)}
+.wbar{display:flex;align-items:center;gap:6px;padding:12px 16px;border-bottom:1px solid var(--wl);font-size:12.5px}
+.wd{width:9px;height:9px;border-radius:50%;background:var(--wl)}
+.wbar b{display:flex;align-items:center;gap:7px;margin-left:10px;font-weight:600}.wbar em{font-style:normal;color:var(--mute);margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wbody{padding:18px;display:grid;gap:10px;font-size:13px;position:relative}
+.wbody small{color:var(--mute);font-size:11.5px;display:block}
+.scene [class*=" a"],.scene [class^="a"]{transition:opacity .8s cubic-bezier(.16,.8,.2,1),transform .8s cubic-bezier(.16,.8,.2,1)}
+.scene:not(.on) .a1,.scene:not(.on) .a2,.scene:not(.on) .a3{opacity:0;transform:translateY(14px)}
+.scene.on .a2{transition-delay:.15s}.scene.on .a3{transition-delay:.3s}
+.ih{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.ih b{font:400 22px var(--h)}.ih span{color:#0c8599;font-size:12px;font-weight:600}
+.sig{background:var(--ws);border-radius:14px;padding:13px 14px;display:grid;gap:7px}.sig b{font-size:14px;line-height:1.3}
+.sig.sm{padding:10px 14px}.sig.sm b{font-size:13px;font-weight:600}
+.sgt{display:flex;gap:8px;align-items:center;color:var(--mute);font-size:11.5px}.sgt i{font-style:normal;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;background:color-mix(in srgb,#1098ad 15%,transparent);color:#1098ad;font-size:12px}
+.why{background:light-dark(#fff,#151b2e);border-radius:10px;padding:9px 11px;font-size:12.5px}.say{font:italic 400 16px/1.35 var(--h)}
+.sga{display:flex;gap:8px;font-size:11.5px;font-weight:600}.sga span{padding:6px 11px;border-radius:9px;border:1px solid var(--wl)}.sga .pri{background:var(--ink);color:var(--bg);border-color:transparent}
+.bh{display:flex;justify-content:space-between;gap:12px;align-items:center}.bh b{display:block;font:400 21px/1.15 var(--h);margin-top:2px}
+.cd{text-align:center;background:color-mix(in srgb,#e8590c 12%,transparent);color:#c24d08;border-radius:12px;padding:6px 12px}.cd b{font:400 26px/1 var(--h)!important}.cd small{color:inherit!important}
+.bprog{height:7px;border-radius:5px;background:var(--wl);overflow:hidden}.bprog span{display:block;height:100%;background:#e8590c;border-radius:5px}
+.bpl{display:flex;justify-content:space-between;font-size:11.5px;color:var(--mute);margin-top:-4px}
+.ans{display:flex;align-items:center;gap:11px;padding:9px 0;border-top:1px solid var(--wl)}.ans i{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-style:normal;background:var(--ws);color:var(--mute);flex:none}.ans i.ok{background:color-mix(in srgb,#2f9e44 14%,transparent);color:#2f9e44}
+.ans span{flex:1}.ans b{font-size:13px}.ans em{font-style:normal;font-size:11.5px;font-weight:600;color:#2f9e44}.ans em.w{color:#c24d08}
+.panel{display:flex;gap:14px;align-items:center;background:var(--ws);border-radius:14px;padding:12px 14px}.panel b{font-size:13px;line-height:1.35}
+.pr{position:relative;width:54px;height:54px;flex:none}.pr svg{width:54px;height:54px}.pr b{position:absolute;inset:0;display:grid;place-items:center;font:400 20px var(--h)!important}
+.wb{position:relative;min-height:330px;border-radius:14px;background:var(--ws) radial-gradient(light-dark(#d9dce6,#2a3150) 1px,transparent 1px) 0 0/16px 16px;padding:12px}
+.fac{display:flex;align-items:center;gap:10px;background:light-dark(#fff,#151b2e);border-radius:10px;padding:8px 12px;font-size:12px;box-shadow:0 2px 8px rgba(20,30,70,.06)}.fac span{font-weight:600;color:#d6336c}.fac i{flex:1;height:5px;border-radius:3px;background:var(--wl);overflow:hidden}.fac em{display:block;width:64%;height:100%;background:#d6336c}.fac b{font-weight:600}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:10px}
+.fr{background:light-dark(rgba(255,255,255,.7),rgba(255,255,255,.03));border-radius:11px;padding:9px;display:flex;flex-direction:column;gap:7px;min-height:240px}
+.fr h6{margin:0 0 2px;font-size:11px;color:var(--mute);font-weight:600}
+.st{display:block;padding:9px 9px 10px;border-radius:4px;font-size:11.5px;line-height:1.3;color:#1c1d24;box-shadow:0 4px 10px rgba(30,40,80,.1);position:relative}
+.st.y{background:#fff1a8}.st.p{background:#ffd3e4}.st.g{background:#c8f0cf}
+.st:nth-child(odd){transform:rotate(-1deg)}.st:nth-child(even){transform:rotate(.8deg)}
+.scene:not(.on) .st{transform:translateY(14px)}
+.vt{display:block;color:#d6336c;font-style:normal;font-size:8px;letter-spacing:2px;margin-top:5px}
+.cur{position:absolute;display:flex;align-items:flex-start;gap:2px;pointer-events:none}.cur svg{width:16px;height:16px}.cur span{color:#fff;font-size:10.5px;font-weight:600;padding:2px 7px;border-radius:5px;margin-top:10px;white-space:nowrap}
+.scene.on .cur{animation:cmv 6s ease-in-out infinite alternate}@keyframes cmv{to{translate:22px -14px}}
+.dh{display:flex;align-items:center;gap:12px;font-size:12px;color:var(--mute);flex-wrap:wrap}.ok2{color:#2f9e44;font-weight:600;display:inline-flex;align-items:center;gap:6px}.ok2::before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor}
+.avs{margin-left:auto;display:flex}.wav{width:24px;height:24px;border-radius:50%;display:inline-grid;place-items:center;color:#fff;font-size:9.5px;font-weight:700;border:2px solid light-dark(#fff,#151b2e);margin-left:-6px}
+.gt{position:relative;background:var(--ws);border-radius:14px;padding:12px 14px;display:grid;gap:11px}
+.gm{display:grid;grid-template-columns:repeat(4,1fr);margin-left:84px;font-size:10.5px;color:var(--mute)}
+.gr{display:grid;grid-template-columns:84px 1fr;align-items:center;font-size:12px}.gr i{position:relative;height:14px;border-radius:7px;background:var(--wl)}
+.gr em{position:absolute;top:0;height:100%;border-radius:7px;background:#0c8f7c;transform-origin:left;transition:transform 1.2s cubic-bezier(.16,.8,.2,1) .2s}.gr em.dn{background:#0a6e60}
+.scene:not(.on) .gr em{transform:scaleX(0)}
+.gr u{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;background:#0a6e60;transform:rotate(45deg);border:2px solid light-dark(#fff,#151b2e)}
+.today{position:absolute;top:30px;bottom:8px;width:0;border-left:1.5px dashed #e03131}.today span{position:absolute;bottom:-14px;top:auto;left:-14px;font-size:9.5px;color:#e03131;font-weight:600}
+.dg{display:grid;grid-template-columns:1fr 1fr;gap:9px}.dc2{display:flex;gap:10px;background:var(--ws);border-radius:12px;padding:11px}.dc2 i{width:26px;height:26px;border-radius:8px;flex:none;display:grid;place-items:center;font-style:normal;background:color-mix(in srgb,#0c8f7c 14%,transparent);color:#0c8f7c}.dc2 b{font-size:12.5px}
+.gh{display:flex;gap:12px;align-items:center}.gh .wav{width:42px;height:42px;font-size:13px;margin:0;border:0}.gh b{font:400 20px var(--h)}
+.sk{display:grid;gap:9px;background:var(--ws);border-radius:14px;padding:12px 14px}
+.skr{display:grid;grid-template-columns:130px 1fr 34px;gap:10px;align-items:center;font-size:12px}.skr i{height:8px;border-radius:5px;background:var(--wl);overflow:hidden}.skr em{display:block;height:100%;background:#7048e8;border-radius:5px;transform-origin:left;transition:transform 1.2s cubic-bezier(.16,.8,.2,1) .25s}.skr b{color:#2f9e44;font-size:11.5px;text-align:right}
+.scene:not(.on) .skr em{transform:scaleX(0)}
+.evd{border-left:3px solid #7048e8;padding:2px 0 2px 12px;display:grid;gap:4px}.evd p{font-size:12.5px;color:var(--mute)}.evd p b{color:var(--ink);font-weight:600}
+.oo{display:flex;align-items:center;justify-content:space-between;background:var(--ws);border-radius:12px;padding:10px 12px}.oo b{font-size:12.5px}.oo em{font-style:normal;font-size:11.5px;font-weight:600;padding:6px 11px;border-radius:9px;background:var(--ink);color:var(--bg)}
+@media(max-width:900px){.mob{background:none!important;padding:0!important;overflow:visible!important}.mob .win{max-width:none}.mob .a1,.mob .a2,.mob .a3{opacity:1!important;transform:none!important}.mob .gr em,.mob .skr em{transform:none!important}.skr{grid-template-columns:110px 1fr 30px}.dg{grid-template-columns:1fr}.fr{min-height:0}.wb{min-height:0}.cols3{grid-template-columns:1fr 1fr}.cols3 .fr:last-child{grid-column:1/-1}}
+</style>
+<script>
+{
+const $=id=>document.getElementById(id);
+const ck='<svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>';
+const logo=(c,s=32)=>`<svg width="${s}" height="${s}" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="${c}"/><path d="M9 23 23 9M9 15l8 8M15 9l8 8M9 9l14 14" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".92"/><circle cx="23" cy="9" r="3.4" fill="#f2c14a"/></svg>`;
+const sr=(g,t,s,r)=>`<div class="sr"><i>${g}</i><span><b>${t}</b><small>${s}</small></span>${r?`<span class="r">${r}</span>`:''}</div>`;
+const MQ=['your CRM','your tender tracker','your whiteboard','your project tool','your timesheets','your learning platform','your market newsletters','your bid library','your client portal','your spreadsheets'];
+$('mq').innerHTML=[...MQ,...MQ].map(t=>`<span>${t}</span>`).join('');
+$('wave').innerHTML=Array.from({length:46},(_,i)=>`<i style="animation-delay:${((i*37)%11)*.09}s"></i>`).join('');
+const win=(c,title,sub,body)=>`<div class="win" style="--c:${c}"><div class="wbar"><span class="wd"></span><span class="wd"></span><span class="wd"></span><b>${logo(c,18)}${title}</b><em>${sub}</em></div><div class="wbody">${body}</div></div>`;
+const av=(n,c)=>`<span class="wav" style="background:${c}">${n}</span>`;
+const S=[
+ {k:'Insight',c:'#1098ad',h:'Know what is changing before your clients ask.',p:'Kindra Insight watches your market for new leaders, strategies, policy and regulation, and tells you why each one matters and what to say about it.',l:['Signals on what you follow, with sources','Talking points on each client in Connect','Points of view drafted when signals cluster'],
+  v:()=>win('#1098ad','Kindra Insight','This week',`<div class="ih"><b>8 things changed this week</b><span>6 about your clients</span></div>
+   <div class="sig a1"><div class="sgt"><i>◎</i><span>People · Moorholme Health and Care Partnership · 2 days ago</span></div><b>Moorholme appoints a new chief executive</b><div class="why"><small>Why it matters to you</small>New chief executives reset the change portfolio in their first 100 days.</div><p class="say">“How is the team preparing for the first 100 days?”</p><div class="sga"><span class="pri">Prepare talking points</span><span>Draft a note</span></div></div>
+   <div class="sig sm a2"><div class="sgt"><i>§</i><span>Policy · 3 days ago</span></div><b>Consultation opens on integrated care funding flows</b></div>
+   <div class="sig sm a3"><div class="sgt"><i>↗</i><span>Strategy · 4 days ago</span></div><b>Millcombe publishes a five-year digital strategy</b></div>`)},
+ {k:'Win',c:'#e8590c',h:'Orchestrate the big bids.',p:'Kindra Win finds tenders that fit, qualifies them in minutes and runs the whole bid: owners, word counts, library, partners and a mock evaluation panel before you submit.',l:['Tender finder scored against what you sell','Compliance matrix, library and partner agreements','Mock panel and spoken rehearsal'],
+  v:()=>win('#e8590c','Kindra Win','Elective recovery programme',`<div class="bh a1"><div><small>Oakwood Mental Health NHS Trust · £1.25m</small><b>Elective recovery programme support</b></div><div class="cd"><b>4</b><small>days left</small></div></div>
+   <div class="bprog a1"><span style="width:72%"></span></div><div class="bpl a1"><span>6 of 9 answers final</span><span>Compliance 14/16</span></div>
+   <div class="ans a2"><i class="ok">✓</i><span><b>Understanding of need</b><small>Priya · 498/500 words</small></span><em>Final</em></div>
+   <div class="ans a2"><i class="ok">✓</i><span><b>Approach and method</b><small>Sam · 1,192/1,200</small></span><em>Final</em></div>
+   <div class="ans a3"><i>✎</i><span><b>Social value</b><small>Amara · 320/500</small></span><em class="w">Writing</em></div>
+   <div class="panel a3"><div class="pr"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--wl)" stroke-width="3.5"/><circle cx="18" cy="18" r="15.5" fill="none" stroke="#e8590c" stroke-width="3.5" stroke-dasharray="80 100" stroke-linecap="round" transform="rotate(-90 18 18)"/></svg><b>82</b></div><div><small>Mock evaluation panel</small><b>Strong on method. Social value needs local numbers.</b></div></div>`)},
+ {k:'Shape',c:'#d6336c',h:'Shape the answer together.',p:'Kindra Shape is a live whiteboard for workshops, kick-offs and problem solving, with a facilitator built in and the client in the room.',l:['Templates, silent storms and voting','A facilitator that keeps time and nudges','Ideas sent straight to a plan or a bid'],
+  v:()=>win('#d6336c','Kindra Shape','Kick-off · Valewick ICB',`<div class="wb"><div class="fac a1"><span>Silent storm</span><i><em></em></i><b>3:20 left</b></div>
+   <div class="cols3"><div class="fr"><h6>What hurts today</h6><span class="st y a1">Five ways in for patients</span><span class="st y a2">Data typed in twice</span><span class="st y a3">No one owns the handoff</span></div>
+   <div class="fr"><h6>Ideas</h6><span class="st p a2">Single front door<i class="vt">●●●●●</i></span><span class="st p a3">Share data once</span><span class="st p a3">Clinical lead per team<i class="vt">●●●</i></span></div>
+   <div class="fr"><h6>Next steps</h6><span class="st g a3">Design workshop in January</span></div></div>
+   <div class="cur a3" style="left:70%;top:62%"><svg viewBox="0 0 16 16"><path d="M2 1l11 6-5 1.5L6 14z" fill="#1098ad"/></svg><span style="background:#1098ad">Helen · client</span></div>
+   <div class="cur a2" style="left:24%;top:72%"><svg viewBox="0 0 16 16"><path d="M2 1l11 6-5 1.5L6 14z" fill="#7048e8"/></svg><span style="background:#7048e8">Priya</span></div></div>`)},
+ {k:'Deliver',c:'#0c8f7c',h:'Win it, then deliver it brilliantly.',p:'A won deal becomes a plan in Kindra Deliver with the team, milestones and benefits already in place. Track risks, write status reports and prove the impact.',l:['Every plan type, from waterfall to agile','RAID, what-if and self-writing status reports','Benefits and client sign-off in their portal'],
+  v:()=>win('#0c8f7c','Kindra Deliver','Integrated care strategy · Elmhurst',`<div class="dh a1"><span class="ok2">On track</span><span>48% done · 43% of days used</span><span class="avs">${av('PS','#7048e8')}${av('SI','#1098ad')}${av('AO','#e8590c')}</span></div>
+   <div class="gt"><div class="gm"><span>Dec</span><span>Jan</span><span>Feb</span><span>Mar</span></div>
+   ${[['Discovery',2,24,1],['Design',20,30,0],['Build',44,34,0],['Handover',74,22,0]].map(([n,l,w,d],k)=>`<div class="gr a${Math.min(3,k+1)}"><span>${n}</span><i><em style="left:${l}%;width:${w}%" class="${d?'dn':''}"></em><u style="left:${l+w}%"></u></i></div>`).join('')}<div class="today" style="left:calc(84px + (100% - 84px)*.36)"><span>Today</span></div></div>
+   <div class="dg"><div class="dc2 a3"><i>✓</i><span><b>Discovery signed off</b><small>By the client sponsor, in their portal</small></span></div><div class="dc2 a3"><i>↗</i><span><b>£646k of £1.27m</b><small>Benefits realised, on trajectory</small></span></div></div>`)},
+ {k:'Grow',c:'#7048e8',h:'And your people grow with every project.',p:'Kindra Grow sees the work people actually did, and builds skills, learning, one-to-ones and reviews from it, so growth rests on evidence.',l:['Objectives, roadmaps and learning paths','Skills evidenced from real work','A review that writes itself'],
+  v:()=>win('#7048e8','Kindra Grow','Priya Shah · Senior consultant',`<div class="gh a1">${av('PS','#7048e8')}<span><b>Priya Shah</b><small>Senior consultant · on track for manager in spring</small></span></div>
+   <div class="sk">${[['Client relationships',84,'+6'],['Bid writing',78,'+11'],['Delivery leadership',66,'+4']].map(([n,w,d],k)=>`<div class="skr a${k+1}"><span>${n}</span><i><em style="width:${w}%"></em></i><b>${d}</b></div>`).join('')}</div>
+   <div class="evd a2"><small>Evidence this quarter, from her work</small><p><b>Wrote the winning answer</b> · Elective recovery bid</p><p><b>Ran the client kick-off</b> · Valewick ICB, in Shape</p><p><b>Delivered Discovery on time</b> · Elmhurst plan</p></div>
+   <div class="oo a3"><span><b>One-to-one Thursday</b><small>Agenda drafted from the evidence</small></span><em>Open</em></div>`)}];
+$('steps').innerHTML=S.map((s,i)=>`<div class="step" data-i="${i}" style="--c:${s.c}"><p class="nm">${logo(s.c,30)}Kindra ${s.k}</p><h3>${s.h}</h3><p>${s.p}</p><ul>${s.l.map(x=>`<li>${ck}<span>${x}</span></li>`).join('')}</ul><div class="mob"><div class="scene" style="--c:${s.c}">${s.v()}</div></div></div>`).join('');
+$('stage2').innerHTML=S.map((s,i)=>`<div class="scene" data-i="${i}" style="--c:${s.c}">${s.v()}</div>`).join('');
+const steps=[...document.querySelectorAll('.step')],scenes=[...document.querySelectorAll('#stage2 .scene')];
+function act(i){steps.forEach(s=>s.classList.toggle('on',+s.dataset.i===i));scenes.forEach(s=>s.classList.toggle('on',+s.dataset.i===i))}
+act(0);
+let cur=-1;function pick(){if(innerWidth<=900)return;const mid=innerHeight*.5;let best=0,bd=1e9;steps.forEach((st,i)=>{const h=st.querySelector('h3').getBoundingClientRect();const d=Math.abs((h.top+h.bottom)/2-mid);if(d<bd){bd=d;best=i}});if(best!==cur){cur=best;act(best)}}addEventListener('scroll',()=>requestAnimationFrame(pick),{passive:true});addEventListener('resize',pick);pick();
+document.querySelectorAll('[data-step]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();steps[+a.dataset.step].scrollIntoView({behavior:'smooth',block:'center'})}));
+const P=[{k:'crm',n:'Connect',c:'#4f5df5',p:14},{k:'insight',n:'Insight',c:'#1098ad',p:16,ai:1},{k:'win',n:'Win',c:'#e8590c',p:18},{k:'shape',n:'Shape',c:'#d6336c',p:8},{k:'deliver',n:'Deliver',c:'#0c8f7c',p:12},{k:'grow',n:'Grow',c:'#7048e8',p:8}];
+const PK=Object.fromEntries(P.map(p=>[p.k,p]));const CORE=['crm','win','shape','deliver','grow'],BUNDLE=48,AI=15;let annual=false;
+const gbp=n=>'£'+(Math.round(n*100)/100).toLocaleString('en-GB',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2});const disc=n=>annual?n*.9:n;
+document.querySelectorAll('[data-p]').forEach(e=>e.dataset.base=e.dataset.p);
+function bill(a){annual=a;$('bm').setAttribute('aria-pressed',!a);$('ba').setAttribute('aria-pressed',a);document.querySelectorAll('[data-p]').forEach(e=>{e.textContent=(e.textContent.startsWith('+')?'+':'')+gbp(disc(+e.dataset.base))});calc()}
+$('bm').onclick=()=>bill(false);$('ba').onclick=()=>bill(true);
+$('cprods').innerHTML=P.map(p=>`<label class="cp" style="--pc:${p.c}"><input type="checkbox" id="cp-${p.k}" value="${p.k}" ${['crm','win','deliver'].includes(p.k)?'checked':''} ${p.k==='crm'?'disabled':''}>${logo(p.c,26)}<span>${p.n}</span><small>£${p.p}${p.ai?' · AI':''}${p.k==='crm'?' · the core':''}</small></label>`).join('');
+const seats=$('seats'),aion=$('aion');
+function calc(){const n=+seats.value;$('seatn').textContent=n;const pick=P.filter(p=>$('cp-'+p.k).checked).map(p=>p.k);const core=pick.filter(k=>CORE.includes(k));const ins=pick.includes('insight');if(ins)aion.checked=true;
+ const L=[];let pp=0;const full=core.length===CORE.length;if(full){pp+=BUNDLE;L.push(['Core suite bundle',BUNDLE])}else core.forEach(k=>{pp+=PK[k].p;L.push(['Kindra '+PK[k].n,PK[k].p])});
+ if(aion.checked){pp+=AI;L.push(['Premium AI',AI])}if(ins){pp+=PK.insight.p;L.push(['Kindra Insight',PK.insight.p])}
+ const free=n<=3&&core.length===1&&!aion.checked&&!ins;const per=free?0:disc(pp);
+ $('ctot').textContent=gbp(per*n);$('cper').textContent=annual?'per month, billed annually':'per month';$('cpp').textContent=free?'Free for up to 3 people':`${gbp(per)} a person a month × ${n} ${n===1?'person':'people'}`;
+ $('clines').innerHTML=free?'':L.map(([a,b])=>`<div><span>${a}</span><span>${gbp(disc(b))}</span></div>`).join('')+(!full&&core.length>=3?`<div><span style="color:var(--k2)">The rest of the core suite: ${gbp(disc(BUNDLE-core.reduce((s,k)=>s+PK[k].p,0)))} more a person</span><span></span></div>`:'');
+ $('cmsg').innerHTML=n>=25?`With ${n} people you'd qualify for volume pricing and a guided migration. <a href="#start" data-tab="demo">Talk to us</a>`:free?'Kindra Connect is free for up to 3 people.':'Monthly per-person licences. Add or remove people and products any time.'}
+[seats,aion].forEach(x=>x.addEventListener('input',calc));$('cprods').addEventListener('change',calc);calc();
+const Q=[['Is Kindra a CRM?','Yes. Kindra Connect is a full CRM built for consultancies and professional services firms: clients, contacts, deals, events, delivery, invoicing and a client portal. The other products plug into it.'],['Can I buy just one product?','Yes. Start with the CRM, and add Insight, Win, Shape, Deliver or Grow whenever you need them. Each is a monthly licence per person.'],['How is it priced?','Like Microsoft 365: a monthly licence per person for each product, with a cheaper bundle for the core suite and an optional AI add-on. Pay annually and save 10%. Firms of 25 people or more get volume pricing.'],['We already have a CRM. How hard is it to move?','We plan and run the migration with you: clients, contacts, deals, projects and history, mapped and checked before you switch over. Most firms move in about four weeks.'],['Does Kindra send emails for me?','Never on its own. Kindra drafts emails and opens them in your own Outlook or Gmail for you to check and send.'],['Can our clients see anything?','Only what you choose. The client portal shows each client their own projects, updates, milestones and changes to approve. Bids and internal notes stay internal.'],['Does it work on my phone?','Yes. Every product works on a phone, including Conference mode for scanning badges at events.']];
+$('faqs').innerHTML=Q.map(([q,a])=>`<details class="rv"><summary>${q}</summary><p>${a}</p></details>`).join('');
+const f=$('f'),done=$('fdone');
+$('fprods').innerHTML=P.map(p=>`<label class="chk"><input type="checkbox" name="products" value="Kindra ${p.n}" id="fp-${p.k}" ${p.k==='crm'?'checked':''}>${p.n}</label>`).join('');
+function tab(t){const demo=t==='demo';$('t-solo').setAttribute('aria-selected',!demo);$('t-demo').setAttribute('aria-selected',demo);$('ftype').value=demo?'Book a demo':'Start free';document.querySelectorAll('.demo-only').forEach(e=>e.hidden=!demo);$('fsub').textContent=demo?'Request a demo':'Create my free workspace';$('fmsg').placeholder=demo?'Tell us about your firm and what you use today.':'What would make Kindra a success for you?';if(!demo)$('fsize').value='Just me';else if($('fsize').value==='Just me')$('fsize').value='11 to 50'}
+$('t-solo').onclick=()=>tab('solo');$('t-demo').onclick=()=>tab('demo');
+document.addEventListener('click',e=>{const a=e.target.closest('[data-tab]');if(a)tab(a.dataset.tab)});
+f.addEventListener('submit',e=>{e.preventDefault();if($('bot').value)return;const demo=$('ftype').value==='Book a demo';$('fdonep').textContent=demo?'We\'ll be in touch within one working day to find a time.':'Your workspace link will arrive by email shortly.';f.hidden=true;done.classList.add('show');f.reset();tab(demo?'demo':'solo')});if(!r.ok)throw 0;show()}catch(x){alert('Sorry, that did not send. Please try again in a moment.')}b.disabled=false});
+$('fagain').onclick=()=>{done.classList.remove('show');f.hidden=false};
+const nav=$('nav'),mb=$('menu'),mn=$('mnav');
+mb.onclick=()=>{const o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+mn.addEventListener('click',e=>{if(e.target.closest('a')){mn.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+const root=document.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;root.classList.add('js');
+const els=[...document.querySelectorAll('.rv')];
+if(rm||!('IntersectionObserver' in window))els.forEach(e=>e.classList.add('in'));
+else{const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1,rootMargin:'0px 0px -5% 0px'});els.forEach(e=>io.observe(e))}
+const sp=$('sayp');sp.innerHTML=sp.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');const words=[...sp.children];
+const shot=$('shot'),bar=$('pbar');let tk=false;
+function sc(){tk=false;const y=scrollY,vh=innerHeight;bar.style.width=(y/Math.max(1,document.documentElement.scrollHeight-vh)*100)+'%';nav.classList.toggle('solid',y>vh*.55);
+ if(!rm){const t=Math.min(1,y/(vh*.7));shot.style.transform=`rotateX(${22*(1-t)}deg) scale(${.94+.06*t})`}
+ const r=sp.getBoundingClientRect();const prog=Math.max(0,Math.min(1,(vh*.85-r.top)/(r.height+vh*.35)));const on=Math.round(prog*words.length);words.forEach((w,i)=>w.classList.toggle('on',rm||i<on))}
+addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(sc)}},{passive:true});sc();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
