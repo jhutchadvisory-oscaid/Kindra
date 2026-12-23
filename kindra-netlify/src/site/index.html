@@ -131,7 +131,7 @@ html.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1.2s cubic-b
   <h1 class="hl"><span><span>The CRM for firms that</span></span><br><span><span style="animation-delay:.14s"><em class="it">win, deliver and grow.</em></span></span></h1>
   <p class="hsub fade" style="animation-delay:.45s">Kindra Connect is the CRM at the centre. Add market insight, bids, workshops, project delivery and people growth when you need them, all working from the same client record.</p>
   <div class="hcta fade" style="animation-delay:.6s"><a class="btn lt" href="#start" data-tab="demo">Book a demo<svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn gh" href="#start" data-tab="solo">Start free</a></div>
-  <p class="hnote fade" style="animation-delay:.7s">Free for up to 3 people · Moving from Salesforce, HubSpot or Dynamics? We migrate you.</p>
+  <p class="hnote fade" style="animation-delay:.7s">Free for up to 3 people · Moving from another CRM? We migrate you.</p>
  </div>
  <div class="shotw"><div class="shot" id="shot" role="img" aria-label="Kindra Connect showing the pipeline, today's meetings and an Insight prompt">
   <div class="app">
@@ -383,7 +383,7 @@ html.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1.2s cubic-b
 .tli b{display:block;font-family:var(--h);font-weight:400;font-size:28px;line-height:1.1}
 .tli span{color:var(--mute);font-size:15px;display:block;margin-top:4px}
 .tli em{font-style:normal;font-size:12.5px;font-weight:600;color:var(--k);display:block;margin-top:6px}
-.from{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.fromline{margin-top:26px;font-weight:600;color:var(--ink);font-size:16px}
 .from span{font-size:14px;font-weight:500;padding:10px 16px;border-radius:14px;background:var(--soft);color:var(--mute)}
 .paths{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
 .path{border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:10px}
@@ -399,7 +399,7 @@ html.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1.2s cubic-b
     <p class="kick rv">Switching to Kindra</p>
     <h2 class="h2 rv">Leave your old CRM behind. We'll carry everything across.</h2>
     <p class="lead rv">Moving CRM is the part everyone dreads, so we do it with you. Your clients, contacts, deals, projects and history come across checked and complete, and your teams are trained before you switch over.</p>
-    <div class="from rv"><span>Salesforce</span><span>HubSpot</span><span>Dynamics 365</span><span>Pipedrive</span><span>Zoho</span><span>Spreadsheets</span></div>
+    <p class="fromline rv">From any CRM, spreadsheet or project tool you use today.</p>
    </div>
    <div class="tl">
     <div class="tli rv"><i><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></i><p><b>Discovery</b><span>We map your current CRM, spreadsheets and the way your teams really work.</span><em>Week 1</em></p></div>
@@ -524,7 +524,7 @@ textarea{min-height:110px;resize:vertical}
     <label class="f">Work email<input type="email" id="femail" name="email" autocomplete="email" required></label>
     <label class="f">Company<input type="text" id="fco" name="company" autocomplete="organization"></label>
     <label class="f">Team size<select id="fsize" name="size"><option>Just me</option><option>2 to 10</option><option selected>11 to 50</option><option>51 to 250</option><option>More than 250</option></select></label>
-    <label class="f full demo-only">Your CRM today<select id="ffrom" name="current_crm"><option>Spreadsheets</option><option>Salesforce</option><option>HubSpot</option><option>Dynamics 365</option><option>Pipedrive</option><option>Something else</option><option>Nothing yet</option></select></label>
+    <label class="f full demo-only">Your CRM today<select id="ffrom" name="current_crm"><option>Another CRM</option><option>Spreadsheets</option><option>A mix of tools</option><option>Nothing yet</option></select></label>
     <div class="full"><p style="font-size:14px;font-weight:600;margin-bottom:8px">Interested in</p><div class="chips" id="fprods"></div></div>
     <label class="f full">Anything we should know?<textarea id="fmsg" name="message" placeholder="Tell us about your firm and what you use today."></textarea></label>
     <div class="full" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><button class="btn pri" type="submit" id="fsub">Request a demo</button><span class="fine">We'll only use your details to reply to you.</span></div>
