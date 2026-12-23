@@ -172,11 +172,11 @@ html.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1.2s cubic-b
 #tick p{text-align:center;font-size:13.5px;margin-bottom:18px;color:#6f7598}
 .mq{display:flex;gap:56px;width:max-content;animation:mq 48s linear infinite}
 .mq span{font:400 26px var(--h);white-space:nowrap;display:flex;align-items:center;gap:56px;color:#c3c7e0}
-.mq span::after{content:'';width:6px;height:6px;border-radius:50%;background:var(--k)}
+.mq span::after{content:'';width:6px;height:6px;border-radius:50%;background:var(--dc,var(--k))}
 @keyframes mq{to{transform:translateX(-50%)}}
 </style>
 <section id="tick" aria-label="What Kindra replaces">
- <p>One platform in place of the tools your firm juggles today</p>
+ <p>Everything your firm runs on, in one place</p>
  <div class="mq" aria-hidden="true" id="mq"></div>
 </section>
 
@@ -194,7 +194,7 @@ html.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1.2s cubic-b
 </style>
 <section id="film" aria-label="The Kindra film">
  <div class="fw" id="fw">
-  <video id="fvid" muted loop playsinline preload="metadata" poster="/media/kindra-film-poster.jpg" aria-label="Kindra film: life moves fast, and Kindra is built for the speed of life">
+  <video id="fvid" muted playsinline preload="metadata" poster="/media/kindra-film-poster.jpg" aria-label="Kindra film: life moves fast, and Kindra is built for the speed of life">
    <source src="/media/kindra-film-720.mp4" type="video/mp4" media="(max-width: 900px)">
    <source src="/media/kindra-film-1080.mp4" type="video/mp4">
   </video>
@@ -665,8 +665,8 @@ const $=id=>document.getElementById(id);
 const ck='<svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>';
 const logo=(c,s=32)=>`<svg width="${s}" height="${s}" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="${c}"/><path d="M9 23 23 9M9 15l8 8M15 9l8 8M9 9l14 14" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".92"/><circle cx="23" cy="9" r="3.4" fill="#f2c14a"/></svg>`;
 const sr=(g,t,s,r)=>`<div class="sr"><i>${g}</i><span><b>${t}</b><small>${s}</small></span>${r?`<span class="r">${r}</span>`:''}</div>`;
-const MQ=['your CRM','your tender tracker','your whiteboard','your project tool','your timesheets','your learning platform','your market newsletters','your bid library','your client portal','your spreadsheets'];
-$('mq').innerHTML=[...MQ,...MQ].map(t=>`<span>${t}</span>`).join('');
+const MQ=[['Client relationships','#4f5df5'],['Market intelligence','#1098ad'],['Pipeline and forecasting','#4f5df5'],['Events and contacts','#4f5df5'],['Tenders and bids','#e8590c'],['Workshops','#d6336c'],['Project delivery','#0c8f7c'],['Timesheets and margin','#4f5df5'],['Invoicing','#4f5df5'],['Client portal','#4f5df5'],['Benefits and impact','#0c8f7c'],['Learning and growth','#7048e8']];
+$('mq').innerHTML=[...MQ,...MQ].map(([t,c])=>`<span style="--dc:${c}">${t}</span>`).join('');
 $('wave').innerHTML=Array.from({length:46},(_,i)=>`<i style="animation-delay:${((i*37)%11)*.09}s"></i>`).join('');
 const win=(c,title,sub,body)=>`<div class="win" style="--c:${c}"><div class="wbar"><span class="wd"></span><span class="wd"></span><span class="wd"></span><b>${logo(c,18)}${title}</b><em>${sub}</em></div><div class="wbody">${body}</div></div>`;
 const av=(n,c)=>`<span class="wav" style="background:${c}">${n}</span>`;
@@ -763,11 +763,14 @@ const root=document.documentElement,rm=matchMedia('(prefers-reduced-motion: redu
 {const v=$('fvid'),fw=$('fw'),bp=$('fplay'),bs=$('fsnd');let user=false;
  const icP='<svg class="i" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg>',icPl='<svg class="i" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>';
  const icOn='<svg class="i" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>',icOff='<svg class="i" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg>';
- const sync=()=>{bp.innerHTML=v.paused?icPl:icP;bp.setAttribute('aria-label',v.paused?'Play film':'Pause film');bs.innerHTML=(v.muted?icOff:icOn)+`<span>${v.muted?'Sound on':'Sound off'}</span>`;bs.setAttribute('aria-label',v.muted?'Turn sound on':'Turn sound off')};
- bp.onclick=()=>{user=true;v.paused?v.play():v.pause();};
- bs.onclick=()=>{v.muted=!v.muted;if(!v.muted){if(v.currentTime>2&&v.paused===false){}v.play()}sync()};
+ const sync=()=>{if(done)return;bp.innerHTML=v.paused?icPl:icP;bp.setAttribute('aria-label',v.paused?'Play film':'Pause film');bs.innerHTML=(v.muted?icOff:icOn)+`<span>${v.muted?'Sound on':'Sound off'}</span>`;bs.setAttribute('aria-label',v.muted?'Turn sound on':'Turn sound off')};
+ let done=false;const icR='<svg class="i" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>';
+ bp.onclick=()=>{user=true;if(done){done=false;v.currentTime=0;v.play();return}v.paused?v.play():v.pause();};
+ v.addEventListener('ended',()=>{done=true;bp.innerHTML=icR+'<span>Watch again</span>';bp.classList.remove('ic');bp.setAttribute('aria-label','Watch the film again')});
+ v.addEventListener('play',()=>{bp.classList.add('ic')});
+ bs.onclick=()=>{v.muted=!v.muted;if(!v.muted&&done){done=false;v.currentTime=0;bp.classList.add('ic')}if(!v.muted)v.play();sync()};
  v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();
- if(!rm&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting&&x.intersectionRatio>.35){if(!user)v.play().catch(()=>{})}else if(!x.isIntersecting||x.intersectionRatio<.15){v.pause()}}),{threshold:[0,.15,.35,.6]}).observe(fw)}
+ if(!rm&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting&&x.intersectionRatio>.35){if(!user&&!done)v.play().catch(()=>{})}else if(!x.isIntersecting||x.intersectionRatio<.15){v.pause()}}),{threshold:[0,.15,.35,.6]}).observe(fw)}
  const grow=()=>{if(innerWidth<=700)return;const r=fw.getBoundingClientRect(),vh=innerHeight;const p=Math.max(0,Math.min(1,(vh-r.top)/(vh*.75)));fw.style.setProperty('--fw',(92+8*p)+'vw');fw.style.setProperty('--fr',(28*(1-p))+'px')};
  if(!rm){addEventListener('scroll',()=>requestAnimationFrame(grow),{passive:true});addEventListener('resize',grow);grow()}}
 
