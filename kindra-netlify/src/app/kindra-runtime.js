@@ -184,13 +184,21 @@
      scheduled agents, get a quiet "not available" so they don't fill the review
      queue with sample text. */
   var lastGesture = 0;
-  ['pointerdown', 'keydown', 'touchstart'].forEach(function (ev) { addEventListener(ev, function (e) { if (e.isTrusted) lastGesture = Date.now(); }, true); });
+  var NAV = '#signin,#launch,#topnav,#tabs,.stabs,.mtabs,nav,[data-go],[data-view],[data-tab],#kdemo-intro,#kdemo-note';
+  ['pointerdown', 'keydown', 'touchstart'].forEach(function (ev) {
+    addEventListener(ev, function (e) {
+      if (!e.isTrusted) return;
+      var t = e.target && e.target.closest ? e.target : null;
+      if (t && t.closest(NAV)) { lastGesture = 0; return; } // moving around the app is not asking AI for anything
+      lastGesture = Date.now();
+    }, true);
+  });
   var sample = {
     limits: function () { return Promise.resolve({ images: true, webSearch: true }); },
     json: function (prompt, opts) {
       opts = opts || {};
       if (!KINDRA_AI_ENDPOINT) {
-        if (Date.now() - lastGesture > 8000) return Promise.reject({ code: 'unavailable', message: 'AI is disconnected in this demo' });
+        if (Date.now() - lastGesture > 6000) return Promise.reject({ code: 'unavailable', message: 'AI is disconnected in this demo' });
         aiNotice();
         return new Promise(function (res) { setTimeout(function () { res(demoAnswer(prompt)); }, 700 + Math.random() * 500); });
       }
@@ -260,6 +268,45 @@
       });
     }
   };
+
+
+  /* ---------- demo note and reset ---------- */
+  function resetDemo() {
+    if (!confirm('Reset the demo? This clears everything you have changed in this browser and starts again from the sample workspace.')) return;
+    try { Object.keys(localStorage).forEach(function (k) { if (/^(lodestar|kindra)/i.test(k)) localStorage.removeItem(k); }); } catch (e) {}
+    try { sessionStorage.clear(); } catch (e) {}
+    location.reload();
+  }
+  window.kindraResetDemo = resetDemo;
+  var css2 = document.createElement('style');
+  css2.textContent =
+    '#kdemo-intro{position:fixed;left:20px;bottom:24px;z-index:2500;width:min(360px,calc(100vw - 28px));padding:18px 18px 16px;border-radius:18px;background:#fff;color:#0e1120;' +
+    'border:1px solid #e7e4dc;box-shadow:0 24px 60px rgba(20,30,70,.18);font:14px/1.5 Inter,system-ui,sans-serif;opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.16,.8,.2,1),transform .7s cubic-bezier(.16,.8,.2,1)}' +
+    '#kdemo-intro.in{opacity:1;transform:none}#kdemo-intro b{display:block;font-weight:600;font-size:15px;margin-bottom:4px}#kdemo-intro p{color:#5b5f70;margin:0}' +
+    '#kdemo-intro .r{display:flex;gap:8px;margin-top:14px}#kdemo-intro button{font:600 13.5px Inter,system-ui,sans-serif;border-radius:10px;padding:9px 14px;cursor:pointer;border:1px solid #e3e0d7;background:#fff;color:#0e1120;min-height:40px}' +
+    '#kdemo-intro button.p{background:#0e1120;color:#fff;border-color:#0e1120}' +
+    '@media(max-width:960px){#kdemo-intro{left:14px;bottom:96px}}' +
+    '.kdemo-reset{cursor:pointer;text-decoration:underline;text-underline-offset:2px}';
+  document.head.appendChild(css2);
+  function introSeen() { try { return localStorage.getItem('kindra_demo_intro') === '1'; } catch (e) { return true; } }
+  function showIntro() {
+    if (introSeen() || document.getElementById('kdemo-intro')) return;
+    var el = document.createElement('div'); el.id = 'kdemo-intro'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'About this demo');
+    el.innerHTML = '<b>You\'re in the Kindra demo</b><p>Explore freely. The clients and deals are sample data, your changes stay in this browser, and AI buttons show sample answers.</p><div class="r"><button class="p" data-k="ok">Got it</button><button data-k="reset">Reset demo</button></div>';
+    el.addEventListener('click', function (e) {
+      var k = e.target.closest('button') && e.target.closest('button').dataset.k; if (!k) return;
+      try { localStorage.setItem('kindra_demo_intro', '1'); } catch (x) {}
+      if (k === 'reset') { resetDemo(); return; }
+      el.classList.remove('in'); setTimeout(function () { el.remove(); }, 700);
+    });
+    document.body.appendChild(el); requestAnimationFrame(function () { el.classList.add('in'); });
+  }
+  function tick() {
+    var si = document.getElementById('signin');
+    if (si) { var lg = si.querySelector('.silegal'); if (lg && !lg.querySelector('.kdemo-reset')) { var a = document.createElement('a'); a.className = 'kdemo-reset'; a.textContent = 'Reset demo'; a.onclick = resetDemo; lg.insertBefore(a, lg.firstChild); } return; }
+    if (!document.getElementById('launch') && !document.getElementById('tour') && document.getElementById('topnav')) showIntro();
+  }
+  setInterval(tick, 1200);
 
   window.claude = {
     demo: true,
